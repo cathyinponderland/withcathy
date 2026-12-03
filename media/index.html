@@ -154,7 +154,7 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
 <section id="testimonials" style="background: #ffffff">
   <div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
     <h2 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 48px); line-height: 1.05; letter-spacing: 0.02em; color: #0d1c6d">What clients say</h2>
-    <div style="columns: 3 300px; column-gap: 24px">
+    <div class="wc-tgrid" style="columns: 3 300px; column-gap: 24px">
       <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
         <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
         <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“I would usually have said yes and powered on through when I actually wanted to say no. Cathy presented a way to make this decision that was entirely different from anything I’d tried before. It was faster, I stayed in integrity, and I wasn’t second-guessing afterwards. It turned out to be the right decision for me and for my client.”</blockquote>
@@ -238,6 +238,59 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
     </div>
   </div>
 </section>
+<script>
+(function () {
+  var box = document.querySelector('#testimonials .wc-tgrid');
+  if (!box) return;
+  var items = [].slice.call(box.children);
+  // Place each testimonial in whichever column is shortest, so the columns end level
+  function lay(force) {
+    var w = box.clientWidth, n = w >= 948 ? 3 : (w >= 624 ? 2 : 1);
+    if (!force && box._n === n) return;
+    box._n = n;
+    box.style.columns = 'auto'; box.style.display = 'flex'; box.style.gap = '24px'; box.style.alignItems = 'flex-start';
+    box.innerHTML = '';
+    var cols = [];
+    for (var i = 0; i < n; i++) { var c = document.createElement('div'); c.style.cssText = 'flex: 1 1 0; min-width: 0; display: flex; flex-direction: column'; box.appendChild(c); cols.push(c); }
+    // measure each testimonial at column width, keep the first one on top of column 1, then place the rest tallest-first into the shortest column
+    items.forEach(function (f) { cols[0].appendChild(f); });
+    var h = items.map(function (f) { return f.offsetHeight + 24; });
+    var tot = cols.map(function () { return 0; });
+    var rest = items.slice(1).map(function (f, i) { return { f: f, h: h[i + 1] }; }).sort(function (x, y) { return y.h - x.h; });
+    var place = [{ f: items[0], h: h[0] }].concat(rest);
+    var buckets = cols.map(function () { return []; });
+    place.forEach(function (it, k) { var j = 0; if (k > 0) for (var q = 1; q < n; q++) if (tot[q] < tot[j]) j = q; buckets[j].push(it); tot[j] += it.h; });
+    // then move or swap cards between columns while that narrows the gap between the tallest and shortest column
+    function spread() { return Math.max.apply(null, tot) - Math.min.apply(null, tot); }
+    for (var round = 0; round < 60 && n > 1; round++) {
+      var best = spread(), act = null;
+      for (var x = 0; x < n; x++) for (var y = 0; y < n; y++) {
+        if (x === y) continue;
+        buckets[x].forEach(function (it, ix) {
+          if (it.f === items[0]) return;
+          tot[x] -= it.h; tot[y] += it.h; var s1 = spread(); tot[x] += it.h; tot[y] -= it.h;
+          if (s1 < best - 1) { best = s1; act = { t: 'move', x: x, y: y, ix: ix }; }
+          buckets[y].forEach(function (jt, iy) {
+            if (jt.f === items[0]) return;
+            var d = it.h - jt.h; tot[x] -= d; tot[y] += d; var s2 = spread(); tot[x] += d; tot[y] -= d;
+            if (s2 < best - 1) { best = s2; act = { t: 'swap', x: x, y: y, ix: ix, iy: iy }; }
+          });
+        });
+      }
+      if (!act) break;
+      var A = buckets[act.x][act.ix];
+      if (act.t === 'move') { buckets[act.x].splice(act.ix, 1); buckets[act.y].push(A); tot[act.x] -= A.h; tot[act.y] += A.h; }
+      else { var B = buckets[act.y][act.iy]; buckets[act.x][act.ix] = B; buckets[act.y][act.iy] = A; tot[act.x] += B.h - A.h; tot[act.y] += A.h - B.h; }
+    }
+    // keep the original order inside each column
+    var order = items.slice();
+    buckets.forEach(function (bk, j) { bk.sort(function (p, q) { return order.indexOf(p.f) - order.indexOf(q.f); }); bk.forEach(function (it) { cols[j].appendChild(it.f); }); });
+  }
+  lay(true);
+  addEventListener('resize', function () { lay(false); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { lay(true); });
+})();
+</script>
 
 <!-- FOOTER -->
 <footer style="background: #3f2e28; color: #ffffff">
