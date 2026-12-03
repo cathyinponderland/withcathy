@@ -193,6 +193,24 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
 .fe-date .y{font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:#6b5a52;padding-bottom:20px}
 @media (max-width:920px){.fe-date{max-width:220px;justify-self:start}.fe-date .d{font-size:84px}}
 </style>
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('e6927d76f51670')
+</script>
 </head>
 <body>
 <div style="width: 100%; background: #ffffff; color: #3f2e28; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.6">
@@ -209,7 +227,7 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
       <a href="/#offers" style="text-decoration: none">Work with me</a>
       <a href="/#about" style="text-decoration: none">About</a>
       <a href="/media/" style="text-decoration: none">Media</a>
-      <a href="#join" class="wc-btn" data-rybbit-event="join_free_event_click" data-rybbit-prop-location="fe_header" style="display: inline-block; padding: 12px 20px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.02em; font-weight: 800; font-family: 'Lexend', sans-serif">Join Faux Failure</a>
+      <a href="#" data-open-book class="wc-btn" data-rybbit-event="join_free_event_click" data-rybbit-prop-location="fe_header" style="display: inline-block; padding: 12px 20px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.02em; font-weight: 800; font-family: 'Lexend', sans-serif">Join Faux Failure</a>
     </nav>
   </div>
 </header>
@@ -225,7 +243,7 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
         <h1 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.08; letter-spacing: 0.005em; color: #0d1c6d">Next one: <span style="color: #1034a6">Faux Failure</span></h1>
         <p style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 20px; color: #9a6412">Sun 7th Feb, 2027</p>
         <p class="mc-p" style="font-size: 20px">The story you tell about one bad result decides whether you try again or shrink your next plan. We rewrite it with the facts that contradict it right next to it, because people who see a setback as specific and temporary keep going.</p>
-        <div><a href="#join" class="mc-cta mc-cta-blue" data-rybbit-event="join_free_event_click" data-rybbit-prop-event="faux_failure" data-rybbit-prop-location="fe_hero">Join Faux Failure<svg width="22" height="12" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10 h32 M26 3 l8 7 l-8 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
+        <div><a href="#" data-open-book class="mc-cta mc-cta-blue" data-rybbit-event="join_free_event_click" data-rybbit-prop-event="faux_failure" data-rybbit-prop-location="fe_hero">Join Faux Failure<svg width="22" height="12" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10 h32 M26 3 l8 7 l-8 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
       </div>
       <div class="fe-date" aria-hidden="true"><span class="m">FEB · SUN</span><span class="d">7</span><span class="y">2027</span></div>
     </div>
@@ -272,6 +290,7 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
         <button type="button" class="fe-vote" data-topic="start-drop">Vote for this</button>
       </article>
     </div>
+    <button type="button" id="fe-open" data-open-book hidden></button>
     <p id="fe-thanks" hidden style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 19px; color: #1034a6">Thanks, your vote is in.</p>
   </div>
 </section>
@@ -293,6 +312,14 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
 
 </div>
 
+<!-- BOOKING MODAL -->
+<div id="book-modal" hidden style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 1000; background: rgba(13, 28, 109, 0.72); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
+  <div role="dialog" aria-modal="true" aria-label="Join Faux Failure" style="position: relative; width: 100%; max-width: 720px; max-height: calc(100vh - 48px); overflow-y: auto; background: #ffffff; border-radius: 16px; padding: 48px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; text-align: center">
+    <button type="button" aria-label="Close" data-close-book style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 22px; background: #e7eaf6; color: #0d1c6d; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3 L13 13 M13 3 L3 13" fill="none" stroke="#0d1c6d" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
+    <p id="fe-voted-msg" hidden style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.3; color: #0d1c6d">Thanks, your vote is in! <span style="color: #1034a6">Want to join the next free event, Faux Failure, on Sun 7th Feb?</span></p>
+    <div style="text-align: left" class="sender-form-field" data-sender-form-id="a861d42ab2a7f783mYk"></div>
+  </div>
+</div>
 <script>
 (function () {
   var toggle = document.getElementById('wc-nav-toggle');
@@ -339,6 +366,9 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
     if (window.rybbit) window.rybbit.event('free_event_vote', { topic: topic });
     try { localStorage.setItem(KEY, topic); } catch (e) {}
     mark(topic);
+    var msg = document.getElementById('fe-voted-msg');
+    if (msg) msg.hidden = false;
+    setTimeout(function () { document.getElementById('fe-open').click(); }, 700);
   });
 })();
 </script>
