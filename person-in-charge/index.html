@@ -177,6 +177,24 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0d1c6d">
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('e6927d76f51670')
+</script>
 </head>
 <body>
 <div style="width: 100%; background: #ffffff; color: #3f2e28; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.6">
@@ -365,11 +383,7 @@ a{color:#1034a6}a:hover{color:#0d1c6d}
 <div id="book-modal" hidden style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 1000; background: rgba(13, 28, 109, 0.72); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
   <div role="dialog" aria-modal="true" aria-label="Join the Person in Charge waitlist" style="position: relative; width: 100%; max-width: 720px; max-height: calc(100vh - 48px); overflow-y: auto; background: #ffffff; border-radius: 16px; padding: 48px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; text-align: center">
     <button type="button" aria-label="Close" data-close-book style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 22px; background: #e7eaf6; color: #0d1c6d; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3 L13 13 M13 3 L3 13" fill="none" stroke="#0d1c6d" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
-    <h2 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15; letter-spacing: 0.02em; text-transform: uppercase; color: #0d1c6d">Join the Person in Charge waitlist</h2>
-    <a class="wc-btn" href="https://api.whatsapp.com/send/?phone=40722198193&amp;text=I%27d%20like%20to%20join%20the%20Person%20in%20Charge%20waitlist" target="_blank" rel="noopener" data-rybbit-event="whatsapp_click" data-rybbit-prop-location="pic_modal" style="display: flex; gap: 12px; align-items: center; justify-content: center; padding: 18px 24px; border-radius: 8px; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 17px; text-decoration: none">Drop Me a Quick WhatsApp</a>
-    <div aria-hidden="true" style="display: flex; gap: 16px; align-items: center; font-family: 'Lexend', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6b5a52"><span style="flex: 1; height: 1px; background: #c7d0f0"></span>Or<span style="flex: 1; height: 1px; background: #c7d0f0"></span></div>
-    <h3 style="margin: 0; font-family: 'Lexend', sans-serif; font-weight: 800; font-size: 20px; color: #0d1c6d">Book a Google Meet Call</h3>
-    <iframe data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ26eYNftTWXLtNZs9qIcFv0yljJTI4QzbIhALrksIlmvNjzVqIFpBYXj35RC0WoIgt6BIq45vx5?gv=true" title="Book a Google Meet call with Cathy" style="border: 0; display: block; width: 100%; height: 600px; border-radius: 8px; background: #f4f6fc"></iframe>
+    <div style="text-align: left" class="sender-form-field" data-sender-form-id="d10d277145a1c0363So"></div>
   </div>
 </div>
 <script>
