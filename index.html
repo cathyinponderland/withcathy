@@ -176,12 +176,13 @@ input[type=checkbox]{width:21px;height:21px;accent-color:var(--navy);margin:0}
 .sms.new{background:var(--blue);color:#fff;border-radius:20px 20px 5px 20px;font-size:20px;line-height:1.5;margin-left:auto}
 .ex>div:last-child small{text-align:right}
 .exs{margin:32px 0 28px;border-bottom:1px solid #c7d0f0}
+.one{max-width:none}@media(min-width:700px){.one{white-space:nowrap}}@media(max-width:699px){.one{text-wrap:balance}}
 .why{border:0;padding-bottom:0}.why h3{padding:0}.why>div{grid-column:2/-1}.why p{max-width:none;margin:0 0 28px}
 @media(max-width:820px){.why>div{grid-column:auto}.ex{grid-template-columns:minmax(0,1fr)}.ex h3{padding:0}.sms{margin-right:8%}.sms.new{margin:0 0 0 8%}}
 </style>
 <section class="band">
 <h2>What I’d change</h2>
-<p>These businesses are made up. The messages, I’m afraid, are everywhere.</p>
+<p class="one">These businesses are made up. The messages, I’m afraid, are everywhere.</p>
 <div class="exs">
 <div class="ex"><h3>Dr. Molar, dentist</h3><div><small>What it says now</small><p class="sms">“Failure to attend will incur a fee.”</p></div><div><small>What I’d send (science-backed)</small><p class="sms new">“Most of our patients turn up on time. Can’t make it and need an exception? Text MOVE by 5pm and we’ll find you another day.”</p></div></div>
 <div class="ex"><h3>Dr. Pawlov, vet</h3><div><small>What it says now</small><p class="sms">“Your pet is overdue for vaccination.”</p></div><div><small>What I’d send (science-backed)</small><p class="sms new">“Miso has never missed a vaccine in 6 years. Shall we make it 7? Tuesday, 10:20?”</p></div></div>
