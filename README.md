@@ -6,8 +6,8 @@ A plain HTML/CSS site with no build step and no dependencies. Every page is a se
 
 | File | Page |
 |---|---|
-| `index.html` | Homepage: who Cathy is, and the two ways to work with her (links to /decide and /launch) |
-| `decide/index.html` | Decisions sales page (withcathy.com/decide): Make the Call, Decisive For Good, Steer with Certainty. This was the homepage until Nov 2026. |
+| `index.html` | Homepage (since 27 Dec 2026): marketing that keeps appointment businesses from losing customers, with calculator and email form |
+| `decide/`, `certainty-day/`, `decisive-af/`, `person-in-charge/`, `free-events/`, `make-the-call/` | Taken offline 27 Dec 2026; they send visitors to the homepage. The full pages are on the `decision-site` branch. |
 | `media/index.html` | Media page (withcathy.com/media): podcasts and awards, grouped into Business and Personal story, with trigger warnings. Pictures are `images/media-*`. |
 | `terms.html` | Terms & Conditions |
 | `termeni.html` | Termeni și Condiții |
