@@ -28,7 +28,7 @@ p:last-child{margin-bottom:0}
 a{color:var(--blue)}
 img,svg{max-width:100%}
 .band{padding:clamp(56px,7vw,104px) max(20px,calc((100% - 1160px)/2))}
-.btn{display:inline-block;background:var(--gold);color:var(--navy);font:400 18px/1.3 'Hammersmith One','Trebuchet MS',sans-serif;padding:17px 26px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn{display:inline-block;text-wrap:balance;background:var(--gold);color:var(--navy);font:400 18px/1.3 'Hammersmith One','Trebuchet MS',sans-serif;padding:17px 26px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
 .btn:hover{background:#f7dda9}
 .navy .btn:focus-visible,.navy a:focus-visible{outline-color:#fff}
 .dark{background:var(--navy);color:#fff}.dark:hover{background:var(--blue)}
@@ -41,7 +41,7 @@ img,svg{max-width:100%}
 .top nav{display:flex;flex-wrap:wrap;gap:4px 26px;margin-left:auto}
 .top nav a{color:var(--navy);text-decoration:none;font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-size:17px;padding:10px 0}
 .top nav a:hover{text-decoration:underline;text-underline-offset:5px}
-@media(max-width:560px){.top nav{margin-left:0;gap:0;justify-content:space-between;flex-wrap:nowrap;width:100%}.top nav a{font-size:clamp(13px,3.8vw,15px)}}
+@media(max-width:560px){.top nav{margin-left:0;gap:0;justify-content:space-between;flex-wrap:nowrap;width:100%}.top nav a{font-size:16px}}
 </style>
 <style>
 .pale{background:var(--pale)}.navy{background:var(--navy);color:#fff}.light{background:#fae7bd}
@@ -77,11 +77,59 @@ footer img,footer svg{height:42px;width:auto;display:block}
 .ft{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid #4a5cad}
 .legal{display:flex;flex-wrap:wrap;gap:12px 26px;font-size:16px;padding-top:22px}
 </style>
+<style>
+.empty{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,84px);align-items:start}
+.empty>div:first-child p{font-size:20px}
+
+.calc{background:var(--pale);border-radius:14px;padding:clamp(22px,3vw,38px)}
+.calc h3{font-size:27px;margin-bottom:4px}
+.q{margin-top:22px}
+label,.lab{display:block;font-weight:600;line-height:1.4;margin-bottom:8px}
+small{display:block;font-size:15px;line-height:1.45;color:#434b70;font-weight:400}
+.row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.calc input:not([type=checkbox]),.calc select,.calc textarea{font:inherit;color:var(--ink);background:#fff;border:1.500px solid #7c88b8;border-radius:6px;padding:11px 14px;width:100%;min-height:50px}
+.row input:not([type=checkbox]){width:140px}
+.calc input:disabled{opacity:.45}
+.row label{display:flex;gap:9px;align-items:center;font-weight:400;margin:0;min-height:44px;cursor:pointer}
+input[type=checkbox]{width:21px;height:21px;accent-color:var(--navy);margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.out{background:var(--navy);color:#fff;border-radius:10px;padding:22px 24px;margin-top:28px}
+.out p{font-size:20px;line-height:1.4;margin-bottom:12px}
+.out strong{font:400 30px/1 'Hammersmith One','Trebuchet MS',sans-serif;color:var(--gold);overflow-wrap:anywhere}
+.out p:last-child{margin-bottom:0}
+.err{color:#9c1530;font-weight:600;margin:12px 0 0}
+.sent{background:#fff;border-radius:8px;padding:18px 20px;margin-top:18px}
+.sent textarea{min-height:170px;font-size:16px;margin:10px 0}
+@media(max-width:900px){.empty{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}.calc{margin-inline:-6px}}
+</style>
+<style>
+.send{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,84px);align-items:start}
+.send>div p{font-size:20px}
+.send>div a{color:var(--gold)}
+#sum{border-top:1px solid #4a5cad;padding-top:18px;margin-top:26px}
+.send .calc{background:#fff;color:var(--ink)}
+.calc .btn{margin:22px 0 14px}.calc .q{margin-top:18px}
+.next{margin:20px 0 0;font-size:17px}
+@media(max-width:900px){.send{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,150px) minmax(0,.8fr) minmax(0,1.2fr);gap:10px clamp(20px,3vw,40px);padding:28px 0;border-top:1px solid #c7d0f0;align-items:start}
+.ex h3{padding-top:12px}
+.ex small{margin-bottom:6px}
+.sms{margin:0;padding:15px 20px;border-radius:20px 20px 20px 5px;background:#e8e8ec;color:#33364a;width:fit-content;max-width:100%}
+.sms.new{background:var(--navy);color:#fff;border-radius:20px 20px 5px 20px;font-size:20px;line-height:1.5;margin-left:auto}
+.ex>div:last-child small{text-align:right}
+.exs{margin:32px 0 28px;border-bottom:1px solid #c7d0f0}
+.one{max-width:none}@media(min-width:700px){.one{white-space:nowrap}}@media(max-width:699px){.one{text-wrap:balance}}
+.why{border:0;padding-bottom:0}.why h3{padding:0}.why>div{grid-column:2/-1}.why p{max-width:none;margin:0 0 28px}
+@media(max-width:820px){.why>div{grid-column:auto}.ex{grid-template-columns:minmax(0,1fr)}.ex h3{padding:0}.sms{margin-right:8%}.sms.new{margin:0 0 0 8%}}
+</style>
 </head>
 <body id="top">
 <header class="top">
 <a href="/" aria-label="With Cathy, home"><svg viewBox="38 38.53 455.76 158.15" width="121" height="42" aria-hidden="true"><path d="M53.246 78.0 45.012 53.85 49.796 53.804 55.684 71.882 54.626 71.79 61.02 57.668H63.872L70.312 71.836L69.07 71.928L75.004 53.85H79.788L71.646 78.0H68.38L61.664 62.636L62.722 62.774L56.466 78.0Z M84.891 78.0V53.85H89.629V78.0ZM87.191 48.514Q85.673 48.514 84.845 47.732Q84.017 46.95 84.017 45.524Q84.017 44.19 84.868 43.362Q85.719 42.534 87.191 42.534Q88.709 42.534 89.537 43.316Q90.365 44.098 90.365 45.524Q90.365 46.858 89.514 47.686Q88.663 48.514 87.191 48.514Z M99.88 78.0V47.686H104.618V78.0ZM94.866 58.45V53.85H110.23V58.45Z M114.562 78.0V43.96H119.3V58.818L118.472 59.37Q118.932 57.76 120.266 56.403Q121.6 55.046 123.44 54.195Q125.28 53.344 127.212 53.344Q129.972 53.344 131.812 54.425Q133.652 55.506 134.572 57.714Q135.492 59.922 135.492 63.28V78.0H130.754V63.602Q130.754 61.532 130.202 60.175Q129.65 58.818 128.5 58.197Q127.35 57.576 125.648 57.668Q124.268 57.668 123.118 58.105Q121.968 58.542 121.117 59.324Q120.266 60.106 119.783 61.141Q119.3 62.176 119.3 63.372V78.0Z" fill="#2a4bb8"/><g transform="translate(42 98.6875) scale(.78333)" fill="none" stroke-width="32"><path d="M96.48 84.6A44 44 0 1 1 96.48 35.4" stroke="#0d1c6d"/><path d="M101.35 44.95A44 44 0 0 1 101.35 75.05" stroke="#e8b558"/></g><path d="M140.56 188.6875 174.04 104.6875H193.24L226.48 188.6875H202.84L188.44 149.6875Q187.24 146.4475 186.28 143.6875Q185.32 140.9275 184.48 138.2875Q183.64 135.6475 182.86 132.8875Q182.08 130.1275 181.48 126.8875L185.32 126.7675Q184.6 130.2475 183.82 133.0075Q183.04 135.7675 182.2 138.2875Q181.36 140.8075 180.34 143.5675Q179.32 146.3275 178.12 149.6875L163.72 188.6875ZM156.88 174.7675 163.96 157.9675H202.84L209.44 174.7675Z M250.5975 188.6875V125.2075H225.1575V104.6875H300.6375V125.2075H274.3575V188.6875Z M367.59 188.6875V104.6875H391.35V188.6875ZM316.71 188.6875V104.6875H340.47V188.6875ZM325.71 157.2475 325.83 136.3675H380.67V157.2475Z M435.03875 188.6875V146.8075L435.87875 152.6875L401.91875 104.6875H428.55875L454.47875 141.8875L440.43875 141.5275L463.83875 104.6875H489.75875L457.23875 154.0075L459.03875 145.8475V188.6875Z" fill="#0d1c6d"/></svg></a>
-<nav aria-label="Main"><a href="/#how">How it works</a><a href="/about/">About</a><a href="/media/" aria-current="page">Media</a><a href="/#questions">Questions</a><a href="/#calculator">Calculator</a></nav>
+<nav aria-label="Main"><a href="/about/">About</a><a href="/media/" aria-current="page">Media</a><a href="/#examples" data-ex-open data-rybbit-event="examples_click" data-rybbit-prop-location="menu">Examples</a><a href="/#calculator" data-calc-open data-rybbit-event="calculator_click" data-rybbit-prop-location="menu">Calculator</a></nav>
 </header>
 <main>
 <section class="band pale">
@@ -118,7 +166,7 @@ footer img,footer svg{height:42px;width:auto;display:block}
 </div></section>
 <section class="band light cta">
 <h2>Wondering what your own empty chairs cost you?</h2>
-<a class="btn dark" href="/#calculator" data-rybbit-event="calculator_click" data-rybbit-prop-location="media_page">Calculate how much you stand to lose</a>
+<a class="btn dark" href="/#calculator" data-calc-open data-rybbit-event="calculator_click" data-rybbit-prop-location="media_page">Calculate how much you stand to lose</a>
 </section>
 <section class="band">
 <div class="ghost"><p>Testimonials</p><h2>Look mom, I’m famous</h2></div>
@@ -144,10 +192,121 @@ footer img,footer svg{height:42px;width:auto;display:block}
 <div class="ft"><a href="/" aria-label="With Cathy, home"><svg viewBox="38 38.53 455.76 158.15" width="121" height="42" aria-hidden="true"><path d="M53.246 78.0 45.012 53.85 49.796 53.804 55.684 71.882 54.626 71.79 61.02 57.668H63.872L70.312 71.836L69.07 71.928L75.004 53.85H79.788L71.646 78.0H68.38L61.664 62.636L62.722 62.774L56.466 78.0Z M84.891 78.0V53.85H89.629V78.0ZM87.191 48.514Q85.673 48.514 84.845 47.732Q84.017 46.95 84.017 45.524Q84.017 44.19 84.868 43.362Q85.719 42.534 87.191 42.534Q88.709 42.534 89.537 43.316Q90.365 44.098 90.365 45.524Q90.365 46.858 89.514 47.686Q88.663 48.514 87.191 48.514Z M99.88 78.0V47.686H104.618V78.0ZM94.866 58.45V53.85H110.23V58.45Z M114.562 78.0V43.96H119.3V58.818L118.472 59.37Q118.932 57.76 120.266 56.403Q121.6 55.046 123.44 54.195Q125.28 53.344 127.212 53.344Q129.972 53.344 131.812 54.425Q133.652 55.506 134.572 57.714Q135.492 59.922 135.492 63.28V78.0H130.754V63.602Q130.754 61.532 130.202 60.175Q129.65 58.818 128.5 58.197Q127.35 57.576 125.648 57.668Q124.268 57.668 123.118 58.105Q121.968 58.542 121.117 59.324Q120.266 60.106 119.783 61.141Q119.3 62.176 119.3 63.372V78.0Z" fill="#fff"/><g transform="translate(42 98.6875) scale(.78333)" fill="none" stroke-width="32"><path d="M96.48 84.6A44 44 0 1 1 96.48 35.4" stroke="#fff"/><path d="M101.35 44.95A44 44 0 0 1 101.35 75.05" stroke="#e8b558"/></g><path d="M140.56 188.6875 174.04 104.6875H193.24L226.48 188.6875H202.84L188.44 149.6875Q187.24 146.4475 186.28 143.6875Q185.32 140.9275 184.48 138.2875Q183.64 135.6475 182.86 132.8875Q182.08 130.1275 181.48 126.8875L185.32 126.7675Q184.6 130.2475 183.82 133.0075Q183.04 135.7675 182.2 138.2875Q181.36 140.8075 180.34 143.5675Q179.32 146.3275 178.12 149.6875L163.72 188.6875ZM156.88 174.7675 163.96 157.9675H202.84L209.44 174.7675Z M250.5975 188.6875V125.2075H225.1575V104.6875H300.6375V125.2075H274.3575V188.6875Z M367.59 188.6875V104.6875H391.35V188.6875ZM316.71 188.6875V104.6875H340.47V188.6875ZM325.71 157.2475 325.83 136.3675H380.67V157.2475Z M435.03875 188.6875V146.8075L435.87875 152.6875L401.91875 104.6875H428.55875L454.47875 141.8875L440.43875 141.5275L463.83875 104.6875H489.75875L457.23875 154.0075L459.03875 145.8475V188.6875Z" fill="#fff"/></svg></a><a href="mailto:chat@withcathy.com">chat@withcathy.com</a></div>
 <nav class="legal" aria-label="Legal"><a href="/terms.html">Terms &amp; Conditions</a><a href="/termeni.html">Termeni si Conditii</a><a href="/privacy.html">Privacy Policy</a><a href="/confidentialitate.html">Politica de Confidentialitate</a><a href="/delivery-cancel.html">Delivery, Return &amp; Cancellation Policy</a><a href="https://anpc.ro/noi-reglementari-de-la-anpc-in-ceea-ce-priveste-procedurile-de-solutionaare-alternativa-a-litigiilor-si-insolventa-a-persoanelor-fizice/">Procedurile de soluționare alternativă a litigiilor (ANPC)</a></nav>
 </footer>
+<style>
+.pop{border:0;padding:0;margin:auto;width:min(1080px,calc(100vw - 40px));max-width:none;max-height:calc(100dvh - 40px);border-radius:14px;color:var(--ink);background:#fff;overflow:auto;overscroll-behavior:contain}
+.pop::backdrop{background:rgba(13,28,109,.72)}
+.pop h2{font-size:27px;line-height:1.2;margin:0 44px 6px 0}
+.pop .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pop .calc{border-radius:0;margin:0;padding:clamp(24px,3vw,38px)}.pop form.calc{background:#fff}
+.pop .calc p{font-size:17px}.pop .out p{font-size:19px}.pop .calc .btn{margin-top:20px}
+.exin{padding:clamp(24px,3.4vw,48px)}.exin h2{font-size:clamp(27px,3vw,36px);margin-bottom:12px}.exin .ex{padding:22px 0}.exin .why{padding-bottom:0}
+.x{position:sticky;top:0;z-index:1;height:0;display:flex;justify-content:flex-end}
+.x button{flex:none;margin:12px 12px 0 0;width:44px;height:44px;border:0;border-radius:50%;background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center}.x button:hover{background:var(--blue)}
+html:has(.pop[open]){overflow:hidden}
+@media(max-width:820px){.pop .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pop{width:100vw;height:100dvh;max-height:none;border-radius:0}}
+</style>
+<dialog class="pop" id="pop" aria-labelledby="d-title">
+<div class="x"><button type="button" aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button></div>
+<div class="cols">
+<div class="calc" id="d-calculator">
+<h2 id="d-title">What is the empty chair costing you?</h2>
+<p>Rough guesses are fine.</p>
+<div class="q"><label for="d-q1">How many people didn’t show up last month?</label>
+<div class="row"><input id="d-q1" inputmode="numeric" autocomplete="off"><label for="d-n1"><input type="checkbox" id="d-n1"> Not sure</label></div></div>
+<div class="q"><label for="d-q2">What’s an average appointment worth, in euros?</label>
+<div class="row"><input id="d-q2" inputmode="decimal" autocomplete="off"></div></div>
+<div class="q"><label for="d-q3">How many customers should have been back over the last 3 months, but aren’t?<small>Think of the ones you’d recognise in the street.</small></label>
+<div class="row"><input id="d-q3" inputmode="numeric" autocomplete="off"><label for="d-n3"><input type="checkbox" id="d-n3"> Not sure</label></div></div>
+<div class="out" aria-live="polite"><p id="d-r1"></p><p id="d-r3"></p></div>
+</div>
+<form class="calc" id="d-f" novalidate>
+<h2>Want me to find out where they’re going?</h2>
+<p>I’ll write back within 3 working days and tell you whether I think I can help. No payment now.</p>
+<div class="two"><div><label for="d-name">Your name</label><input id="d-name" autocomplete="name"></div>
+<div><label for="d-biz">Business name</label><input id="d-biz" autocomplete="organization"></div></div>
+<div class="q"><label for="d-kind">Type of business</label><select id="d-kind"><option value="">Choose one</option><option>Dentist</option><option>Vet</option><option>Clinic</option><option>Salon</option><option>Other</option></select></div>
+<div class="q"><label for="d-msg">What does your reminder say now? Paste it here. (Optional)<small>Please leave out customers’ names and details.</small></label><textarea id="d-msg" rows="3"></textarea></div>
+<p class="err" id="d-err" role="alert" hidden></p>
+<button class="btn dark" type="submit">Send Cathy my client numbers<small>and find out how I can win them back</small></button>
+<small>This opens an email to me with your numbers filled in. <a href="/privacy.html">Privacy Policy</a></small>
+<div class="sent" id="d-sent" tabindex="-1" hidden><strong>Your email should be open now. Press send there and it’s on its way.</strong><p>Nothing opened? Copy this and email it to <a href="mailto:chat@withcathy.com">chat@withcathy.com</a>.</p><textarea id="d-copytext" readonly aria-label="Your message to Cathy"></textarea><button class="btn dark" type="button" id="d-copy">Copy message</button></div>
+</form>
+</div>
+</dialog>
+<dialog class="pop" id="pop-ex" aria-labelledby="ex-title">
+<div class="x"><button type="button" aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button></div>
+<div class="exin">
+<h2 id="ex-title">What I’d change</h2>
+<p class="one">These businesses are made up. The messages, I’m afraid, are everywhere.</p>
+<div class="exs">
+<div class="ex"><h3>Dr. Molar, dentist</h3><div><small>What it says now</small><p class="sms">“Failure to attend will incur a fee.”</p></div><div><small>What I’d send (science-backed)</small><p class="sms new">“Most of our patients turn up on time. Can’t make it and need an exception? Text MOVE by 5pm and we’ll find you another day.”</p></div></div>
+<div class="ex"><h3>Dr. Pawlov, vet</h3><div><small>What it says now</small><p class="sms">“Your pet is overdue for vaccination.”</p></div><div><small>What I’d send (science-backed)</small><p class="sms new">“Miso has never missed a vaccine in 6 years. Shall we make it 7? Tuesday, 10:20?”</p></div></div>
+<div class="ex"><h3>Fringe Decisions, salon</h3><div><small>What it says now</small><p class="sms">“Thank you for your visit. Please leave us a review.”</p></div><div><small>What I’d send (science-backed)</small><p class="sms new">“You were brave about that fringe, and you were RIGHT. If a friend asks who did it, tell her to ask for Ana.”</p></div></div>
+</div>
+<div class="ex why"><h3>Why science-backed?</h3><div><p>Behavioral economics shows us that people respond to things like social norms (what most people do), consistency (what they’ve already kept up) and how easy the next step is. Each of these messages uses at least one of them.</p>
+<a class="btn dark" href="#calculator" data-calc-open data-rybbit-event="calculator_click" data-rybbit-prop-location="examples_popup">Calculate how much you stand to lose</a></div></div>
+</div>
+</dialog>
 <script>
-{const left=new Set([25,50,75]);let tick=false;
+{
+// Reads "1.000", "1,000", "49,50" and "49.50". Returns null when empty, NaN when it isn't a usable number.
+const num=(s,whole)=>{s=s.replace(/[€\s]/g,'');if(!s)return null;
+ if(/^\d{1,3}([.,]\d{3})+$/.test(s))s=s.replace(/[.,]/g,'');else s=s.replace(',','.');
+ if(!/^\d+(\.\d+)?$/.test(s))return NaN;const n=+s;return n>1e6||(whole&&n%1)?NaN:n};
+const eur=n=>'€'+n.toLocaleString('en-GB',{maximumFractionDigits:n%1?2:0,minimumFractionDigits:n%1?2:0});
+const say=(el,a,b,c)=>{el.textContent=a;if(b){const s=document.createElement('strong');s.textContent=b;el.append(s,c||'')}};
+const line=(el,v,b,pre,post,wait)=>{
+ if(v==='ns')say(el,'You’re not sure, and that’s worth knowing. We’d count this first.');
+ else if(v===0)say(el,'Nothing lost here. Lovely.');
+ else if(Number.isNaN(v))say(el,'That needs a whole number, like 20.');
+ else if(Number.isNaN(b)||b===0)say(el,'What an appointment is worth needs to be a number above 0, like 50.');
+ else if(v===null||b===null)say(el,wait);
+ else say(el,pre,eur(Math.round(v*b*100)/100),post)};
+// Rybbit: counts what people do, never the numbers or names they type.
+const track=(n,p)=>{try{window.rybbit?.event(n,p)}catch{}};let done=false;
+// The calculator and form can be on the page twice (in the page and in the popup, whose ids start with "d-"). What's typed in one shows up in the other.
+const fields=['q1','n1','q2','q3','n3','name','biz','kind','msg'],sets=['','d-'].filter(p=>document.getElementById(p+'calculator')),draws=[];let from='page';
+const wire=p=>{const $=i=>document.getElementById(p+i),where=p?'popup':'page';
+const read=()=>({a:$('n1').checked?'ns':num($('q1').value,1),b:num($('q2').value),c:$('n3').checked?'ns':num($('q3').value,1)});
+const draw=()=>{$('q1').disabled=$('n1').checked;$('q3').disabled=$('n3').checked;const {a,b,c}=read();
+ line($('r1'),a,b,'No-shows cost you about ',' last month.','Fill in the numbers to see what no-shows cost you.');
+ line($('r3'),c,b,'If everyone who’s gone missing came back just once, that’s about ','.','And what it’s worth if the missing ones came back.');
+ const ok=x=>x!==null&&!Number.isNaN(x),v=x=>x==='ns'?'not sure':x;
+ if(!done&&ok(a)&&ok(b)&&ok(c)&&b>0){done=true;track('calculator_completed',{location:from})}
+ if(!$('sum'))return;
+ $('sum').textContent='';
+ if(ok(a)&&ok(b)&&ok(c)&&b>0)$('sum').append(`Your numbers: ${v(a)==='not sure'?'not sure how many':v(a)} didn’t show up last month, ${eur(b)} an appointment, ${v(c)==='not sure'?'not sure how many':v(c)} should have been back over the last 3 months. `);
+ else $('sum').append('You haven’t filled in the calculator yet. ');
+ const l=document.createElement('a');l.href='#calculator';l.textContent=ok(a)&&ok(b)&&ok(c)&&b>0?'Change them':'It takes a minute, or send this without it';$('sum').append(l)};
+draws.push(draw);draw();
+const sync=()=>{from=where;for(const q of sets)if(q!==p)for(const f of fields){const o=document.getElementById(q+f),s=$(f);o.type==='checkbox'?o.checked=s.checked:o.value=s.value}for(const d of draws)d()};
+for(const e of ['input','change'])for(const i of ['calculator','f'])$(i).addEventListener(e,sync);
+const fail=(m,id)=>{$('err').textContent=m;$('err').hidden=false;$(id).focus()};
+$('f').addEventListener('submit',e=>{e.preventDefault();$('err').hidden=true;const {a,b,c}=read();
+ for(const [i,m] of [['name','What’s your name?'],['biz','What’s your business called?'],['kind','What type of business is it?']])if(!$(i).value.trim())return fail(m,i);
+ const ok=x=>x!==null&&!Number.isNaN(x),v=x=>x==='ns'?'Not sure':ok(x)?x:'Not filled in',cost=x=>x!=='ns'&&ok(x)&&ok(b);
+ const t=['Hi Cathy,','','Here are my numbers:','',
+ 'No-shows last month: '+v(a),'Average appointment: '+(ok(b)?eur(b):'Not filled in'),'Customers who should have been back over the last 3 months: '+v(c),
+ cost(a)?'No-shows cost: about '+eur(Math.round(a*b*100)/100):'',cost(c)?'If the missing ones came back once: about '+eur(Math.round(c*b*100)/100):'','',
+ 'Name: '+$('name').value.trim(),'Business: '+$('biz').value.trim(),'Type: '+$('kind').value,
+ $('msg').value.trim()?'\nMy reminder says now:\n'+$('msg').value.trim():''].join('\n').replace(/\n{3,}/g,'\n\n').trim();
+ track('form_sent',{location:where,calculator:done?'filled_in':'not_filled_in'});
+ $('copytext').value=t;$('sent').hidden=false;$('sent').focus();
+ location.href='mailto:chat@withcathy.com?subject='+encodeURIComponent('My numbers: '+$('biz').value.trim())+'&body='+encodeURIComponent(t.slice(0,1700).replace(/\n/g,'\r\n'))});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('copytext').value)}catch{$('copytext').select();document.execCommand('copy')}$('copy').textContent='Copied'});
+};
+sets.forEach(wire);
+const id=i=>document.getElementById(i),pop=id('pop'),exs=id('pop-ex');
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;
+ if(a.hasAttribute('data-ex-open')&&exs.showModal&&!(e.metaKey||e.ctrlKey||e.shiftKey)){e.preventDefault();exs.showModal();exs.scrollTop=0;return}
+ if(a.hasAttribute('data-calc-open')&&pop.showModal&&!(e.metaKey||e.ctrlKey||e.shiftKey)){e.preventDefault();if(exs.open)exs.close();pop.showModal();pop.scrollTop=0;const q=id('d-q1').disabled?'d-n1':'d-q1';if(matchMedia('(hover:hover)').matches)id(q).focus({preventScroll:true});return}
+ const h=a.getAttribute('href');if((h==='#calculator'&&id('q1'))||h==='#send')setTimeout(()=>id(h==='#send'?'name':id('q1').disabled?'n1':'q1').focus({preventScroll:true}),450)});
+for(const d of [pop,exs])d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x button'))d.close()});
+const left=new Set([25,50,75]);let tick=false;
 addEventListener('scroll',()=>{if(tick||!left.size)return;tick=true;requestAnimationFrame(()=>{tick=false;const p=scrollY/Math.max(document.documentElement.scrollHeight-innerHeight,1)*100;
- for(const x of left)if(p>=x){left.delete(x);try{window.rybbit?.event('scroll_depth',{percent:x})}catch{}}})},{passive:true})}
+ for(const x of left)if(p>=x){left.delete(x);track('scroll_depth',{percent:x})}})},{passive:true});
+}
 </script>
 </body>
 </html>
