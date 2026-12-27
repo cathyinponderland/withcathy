@@ -421,7 +421,7 @@ const fields=['q1','n1','q2','q3','n3','name','biz','kind','msg'],sets=['','d-']
 const wire=p=>{const $=i=>document.getElementById(p+i),where=p?'popup':'page';
 const read=()=>({a:$('n1').checked?'ns':num($('q1').value,1),b:num($('q2').value),c:$('n3').checked?'ns':num($('q3').value,1)});
 const draw=()=>{$('q1').disabled=$('n1').checked;$('q3').disabled=$('n3').checked;const {a,b,c}=read();
- line($('r1'),a,b,'No-shows cost you about ',' last month.','Fill in the numbers to see what no-shows cost you.');
+ line($('r1'),a>0?a*3:a,b,'At that rate, no-shows cost you about ',' every 3 months.','Fill in the numbers to see what no-shows cost you.');
  line($('r3'),c,b,'If everyone who’s gone missing came back just once, that’s about ','.','And what it’s worth if the missing ones came back.');
  const ok=x=>x!==null&&!Number.isNaN(x),v=x=>x==='ns'?'not sure':x;
  if(!done&&ok(a)&&ok(b)&&ok(c)&&b>0){done=true;track('calculator_completed',{location:from})}
@@ -439,7 +439,7 @@ $('f').addEventListener('submit',e=>{e.preventDefault();$('err').hidden=true;con
  const ok=x=>x!==null&&!Number.isNaN(x),v=x=>x==='ns'?'Not sure':ok(x)?x:'Not filled in',cost=x=>x!=='ns'&&ok(x)&&ok(b);
  const t=['Hi Cathy,','','Here are my numbers:','',
  'No-shows last month: '+v(a),'Average appointment: '+(ok(b)?eur(b):'Not filled in'),'Customers who should have been back over the last 3 months: '+v(c),
- cost(a)?'No-shows cost: about '+eur(Math.round(a*b*100)/100):'',cost(c)?'If the missing ones came back once: about '+eur(Math.round(c*b*100)/100):'','',
+ cost(a)?'No-shows cost over 3 months, at that rate: about '+eur(Math.round(a*3*b*100)/100):'',cost(c)?'If the missing ones came back once: about '+eur(Math.round(c*b*100)/100):'','',
  'Name: '+$('name').value.trim(),'Business: '+$('biz').value.trim(),'Type: '+$('kind').value,
  $('msg').value.trim()?'\nMy reminder says now:\n'+$('msg').value.trim():''].join('\n').replace(/\n{3,}/g,'\n\n').trim();
  track('form_sent',{location:where,calculator:done?'filled_in':'not_filled_in'});
