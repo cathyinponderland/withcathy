@@ -1,460 +1,140 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Cathy – With Cathy</title>
-<meta name="description" content="I help small business owners make decisions they can stand behind, using behavioural science.">
+<meta name="description" content="I help businesses that run on appointments keep the customers they already have, using behavioral science.">
 <link rel="canonical" href="https://withcathy.com/about/">
-<meta property="og:site_name" content="With Cathy">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://withcathy.com/about/">
 <meta property="og:title" content="Hi, I’m Cathy.">
-<meta property="og:description" content="I help small business owners make decisions they can stand behind, using behavioural science.">
-<meta property="og:image" content="https://withcathy.com/images/share-home.jpg">
+<meta property="og:description" content="I help businesses that run on appointments keep the customers they already have, using behavioral science.">
+<meta property="og:image" content="https://withcathy.com/images/cathy-desk.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hi, I’m Cathy.">
-<meta name="twitter:description" content="I help small business owners make decisions they can stand behind, using behavioural science.">
-<meta name="twitter:image" content="https://withcathy.com/images/share-home.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
-<style>
-:root{--wc-yellow:#efcb89}
-@media (max-width:760px){:root{--wc-yellow:#f5ddb2}}
-body{margin:0}
-h1,h2,h3{text-wrap:balance}
-a{color:#1034a6}a:hover{color:#0d1c6d}
-[hidden]{display:none !important} html{scroll-behavior:smooth}
-.wc-btn{background:#0d1c6d;color:#ffffff}.wc-btn:hover{background:#1034a6;color:#ffffff}
-.wc-nav-toggle{display:none}
-.wc-burger{display:none}
-@media (max-width:760px){
-  .wc-burger{display:flex;align-items:center;justify-content:center;width:40px;height:40px;cursor:pointer;flex:0 0 auto}
-  .wc-nav-links{display:none !important;position:absolute;top:100%;left:0;right:0;background:#ffffff;flex-direction:column;align-items:flex-start;gap:16px;padding:24px 32px;border-bottom:1px solid #c7d0f0;box-shadow:0 8px 16px rgba(13,28,109,0.08);z-index:20}
-  .wc-nav-toggle:checked ~ .wc-nav-links{display:flex !important}
-}
-
-/* page */
-.mc-wrap{max-width:1200px;margin:0 auto;padding:96px 32px;box-sizing:border-box}
-.mc-kicker{font-family:'Martel Sans',sans-serif;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1034a6}
-.mc-h2{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:.01em;color:#0d1c6d}
-.mc-p{margin:0;font-size:19px;line-height:1.65;color:#283c41}
-.mc-cta{display:inline-flex;gap:12px;align-items:center;padding:18px 30px;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:16px;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;border-radius:4px}
-.mc-cta-blue{background:#1034a6;color:#ffffff}.mc-cta-blue:hover{background:#0d1c6d;color:#ffffff}
-.mc-cta-gold{background:#efcb89;color:#3f2e28}.mc-cta-gold:hover{background:#f5ddb2;color:#3f2e28}
-.mc-note{margin:0;font-size:16px;line-height:1.55;color:#5c6a70;max-width:520px}
-
-/* hero */
-.mc-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center}
-@media (max-width:920px){.mc-hero{grid-template-columns:1fr}}
-.mc-price{display:inline-flex;align-items:baseline;gap:10px;font-family:'Martel Sans',sans-serif}
-.mc-brief{position:relative;background:#ffffff;border:2px solid #0d1c6d;border-radius:6px;padding:30px 30px 26px;box-shadow:16px 16px 0 #efcb89;font-family:'Martel Sans',sans-serif;max-width:440px;justify-self:center;width:100%;box-sizing:border-box}
-.mc-brief-row{display:flex;flex-direction:column;gap:7px;padding:13px 0;border-top:1px solid #e7eaf6}
-.mc-brief-row b{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1034a6}
-.mc-line{height:8px;border-radius:4px;background:#e7eaf6}
-.mc-call{margin-top:6px;display:flex;align-items:center;gap:12px;background:#0d1c6d;color:#ffffff;border-radius:4px;padding:14px 16px;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-/* activation */
-.mc-scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
-.mc-scene{background:#ffffff;border-radius:8px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:18px}
-.mc-scene p{margin:0;font-size:21px;line-height:1.6;color:#0d1c6d}
-.mc-tag{align-self:flex-start;font-family:'Martel Sans',sans-serif;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:4px}
-
-/* steps */
-.mc-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;counter-reset:s}
-.mc-step{position:relative;background:#f4f6fc;border-radius:8px;padding:34px 30px 32px;display:flex;flex-direction:column;gap:14px;border-top:8px solid #1034a6}
-.mc-step:nth-child(2){border-top-color:#e09f27}
-.mc-step:nth-child(3){border-top-color:#0d1c6d}
-.mc-num{width:46px;height:46px;border-radius:23px;display:flex;align-items:center;justify-content:center;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:20px}
-.mc-step h3{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:23px;line-height:1.25;color:#0d1c6d}
-.mc-step .when{font-family:'Martel Sans',sans-serif;font-size:14px;font-weight:700;color:#6b5a52;letter-spacing:.02em}
-.mc-step p{margin:0;font-size:17px;line-height:1.6;color:#283c41}
-
-/* quotes */
-.mc-quote{margin:0;position:relative;background:#ffffff;border:4px solid #1034a6;border-radius:40px 40px 40px 6px;padding:60px clamp(26px,4vw,52px) 36px;display:flex;flex-direction:column;gap:24px}
-.mc-quote blockquote{margin:0;font-style:italic;font-size:clamp(20px,2.2vw,24px);line-height:1.5;color:#0d1c6d}
-.mc-quote .mark{position:absolute;left:28px;top:-42px;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:140px;line-height:1;color:var(--wc-yellow)}
-.mc-who{display:flex;gap:14px;align-items:center}
-.mc-who .av{flex:0 0 48px;height:48px;border-radius:24px;background:#0d1c6d;color:var(--wc-yellow);display:flex;align-items:center;justify-content:center;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:16px}
-.mc-who .nm{font-family:'Martel Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1034a6}
-
-/* walk away */
-.mc-get{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
-.mc-get li{display:flex;gap:16px;align-items:flex-start;background:#ffffff;border-radius:8px;padding:22px 24px;font-size:18px;line-height:1.55;color:#283c41}
-.mc-check{flex:0 0 30px;height:30px;border-radius:15px;background:#1034a6;display:flex;align-items:center;justify-content:center;margin-top:1px}
-
-/* fit */
-.mc-fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
-.mc-fit-card{border-radius:8px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:14px}
-.mc-fit-card h3{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:24px;display:flex;gap:12px;align-items:center}
-.mc-fit-card p{margin:0;font-size:18px;line-height:1.6}
-
-.mc-invest{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
-@media (max-width:920px){.mc-invest{grid-template-columns:1fr;gap:44px}}
-/* faq */
-.mc-faq{display:flex;flex-direction:column;border-top:2px solid #0d1c6d}
-.mc-faq details{border-bottom:1px solid #c7d0f0}
-.mc-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:'Martel Sans',sans-serif;font-weight:700;font-size:20px;line-height:1.35;color:#0d1c6d}
-.mc-faq summary::-webkit-details-marker{display:none}
-.mc-faq summary .pm{flex:0 0 32px;height:32px;border-radius:16px;background:#e7eaf6;display:flex;align-items:center;justify-content:center;transition:transform .2s}
-.mc-faq details[open] summary .pm{transform:rotate(45deg)}
-.mc-faq details p{margin:0 0 26px;max-width:760px;font-size:18px;line-height:1.65;color:#283c41}
-
-/* about */
-.mc-about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px;align-items:center}
-@media (max-width:820px){.mc-about{grid-template-columns:1fr}}
-.mc-photo{position:relative;max-width:340px;width:100%;aspect-ratio:3/4}
-.mc-photo .b{position:absolute;inset:18px -18px -18px 18px;background:#efcb89;border-radius:170px 170px 8px 8px}
-.mc-photo img{position:relative;display:block;width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:170px 170px 8px 8px}
-@media (max-width:820px){.mc-photo{max-width:260px}}
-.mc-scene-h{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:clamp(24px,2.4vw,30px);line-height:1.2;color:#0d1c6d}
-.mc-asks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
-.mc-ask{background:#ffffff;border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.mc-ask p{margin:0;font-size:19px;line-height:1.55;color:#283c41}
-.mc-step p+p{margin-top:12px}
-.mc-steps-c{gap:20px}.mc-steps-c .mc-step{padding:22px 22px 20px;gap:10px}.mc-steps-c .mc-step h3{font-size:20px}.mc-steps-c .mc-step p{font-size:16px;line-height:1.55}
-.mc-step-top{display:flex;gap:14px;align-items:center}
-.mc-step-top .mc-num{flex:0 0 46px}
-.mc-step-top div{display:flex;flex-direction:column;gap:2px}
-.mc-inside{background:#fbf1df;border-radius:8px;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
-.mc-inside-k{font-family:'Martel Sans',sans-serif;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#9a6412}
-.mc-inside-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 28px}
-@media (min-width:1000px){.mc-inside-grid{grid-template-columns:.8fr 1.3fr 1.7fr .9fr}}
-.mc-inside-grid div{display:flex;flex-direction:column;gap:6px;border-left:3px solid #e09f27;padding-left:14px}
-.mc-inside-grid b{font-family:'Martel Sans',sans-serif;font-weight:700;font-size:16px;color:#0d1c6d}
-.mc-inside-grid p,.mc-inside-grid li{margin:0;font-size:15px;line-height:1.5;color:#3f2e28}
-.mc-inside-grid ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
-.mc-inside-note{margin:0;font-weight:700;font-size:16px;color:#1034a6}
-.mc-say-sec{box-sizing:border-box;background:#fbf1df;border-top:8px solid #efcb89;min-height:100vh;min-height:100svh;display:flex;align-items:center}
-.mc-say-sec .mc-wrap{width:100%;padding-top:56px;padding-bottom:56px}
-.mc-say{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:64px;align-items:center}
-.mc-bubble{position:relative;background:#ffffff;border:4px solid #0d1c6d;border-radius:40px 40px 40px 40px;padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;gap:28px;box-shadow:10px 10px 0 #efcb89}
-.mc-bubble::after{content:"";position:absolute;right:-34px;top:46%;width:34px;height:40px;background:#0d1c6d;clip-path:polygon(0 0,100% 50%,0 100%)}
-.mc-bubble::before{content:"";position:absolute;right:-24px;top:calc(46% + 7px);width:26px;height:26px;background:#ffffff;clip-path:polygon(0 0,100% 50%,0 100%);z-index:1}
-.mc-bubble h2{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,48px);line-height:1.12;letter-spacing:.005em;color:#0d1c6d}
-.mc-bubble-body{display:flex;flex-direction:column;gap:16px}
-.mc-bubble-body p{margin:0;font-size:clamp(19px,1.7vw,22px);line-height:1.6;color:#3f2e28}
-.mc-bubble-body p:last-child{font-weight:700;color:#0d1c6d}
-.mc-say-photo{position:relative;max-width:420px;width:100%;justify-self:center}
-.mc-say-photo .b{position:absolute;inset:22px -22px -22px 22px;background:#0d1c6d;border-radius:200px 200px 8px 8px}
-.mc-say-photo img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 8px 8px;background:#c7d0f0}
-@media (max-width:860px){
-.mc-say{grid-template-columns:1fr;gap:44px}
-.mc-say-photo{order:-1;max-width:220px;justify-self:start}
-.mc-say-photo .b{inset:14px -14px -14px 14px}
-.mc-bubble::after{right:auto;left:56px;top:-34px;width:40px;height:34px;clip-path:polygon(0 100%,50% 0,100% 100%)}
-.mc-bubble::before{right:auto;left:63px;top:-23px;width:26px;height:26px;clip-path:polygon(0 100%,50% 0,100% 100%)}
-.mc-say-sec{min-height:0}
-}
-.mc-full{box-sizing:border-box;min-height:100vh;min-height:100svh;display:flex;align-items:center}
-@media (max-width:860px){.mc-full{min-height:0}}
-.mc-get-stack{grid-template-columns:1fr;gap:16px}
-.mc-get-stack li{font-size:clamp(18px,1.6vw,21px);padding:24px 28px}
-.mc-walk-vis{position:relative;justify-self:center;width:100%;max-width:480px;padding-bottom:190px}
-.mc-walk-vis .mc-say-photo{max-width:320px;margin-left:auto}
-.mc-brief-sm{position:absolute;left:0;bottom:0;max-width:260px;padding:20px 20px 16px;box-shadow:10px 10px 0 #efcb89}
-.mc-brief-sm .mc-brief-row{padding:8px 0;gap:5px}
-.mc-brief-sm .mc-brief-row b{font-size:10px}
-.mc-brief-sm .mc-line{height:6px}
-@media (max-width:860px){.mc-walk-vis{order:0;max-width:340px;justify-self:start;padding-bottom:0}.mc-walk-vis .mc-say-photo{display:none}.mc-brief-sm{position:relative;max-width:300px}}
-</style>
-<style>
-.pg-tagrow{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #e7eaf6;font-family:'Martel Sans',sans-serif;font-size:14px;color:#283c41}
-.pg-tag{flex:0 0 92px;text-align:center;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 0;border-radius:4px}
-.pg-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
-.pg-card{background:#ffffff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:12px;border-top:8px solid #1034a6}
-.pg-card h3{margin:0;font-family:'Martel Sans',sans-serif;font-weight:800;font-size:21px;line-height:1.3;color:#0d1c6d}
-.pg-card .when{font-family:'Martel Sans',sans-serif;font-size:14px;font-weight:700;color:#6b5a52}
-.pg-card p{margin:0;font-size:17px;line-height:1.6;color:#283c41}
-.pg-sort{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
-.pg-sort li{background:#ffffff;border-radius:8px;padding:16px 18px;font-family:'Martel Sans',sans-serif;font-weight:700;font-size:17px;color:#0d1c6d;border-left:6px solid #2a4bb8}
-.pg-after{background:#0d1c6d;color:#ffffff;border-radius:12px;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:16px}
-.pg-after p{margin:0;font-size:clamp(19px,1.8vw,22px);line-height:1.6;color:#ffffff}
-@media (max-width:760px){#top > div{padding-top:40px !important}}
-</style>
+<link rel="icon" href="/favicon.ico"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script src="https://app.rybbit.io/api/script.js?siteId=5cf7d954d737" defer></script>
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0d1c6d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
 <style>
-.ab-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
-.ab-two div{border-radius:8px;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:12px}
-.ab-two span{font-family:'Martel Sans',sans-serif;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.ab-two p{margin:0;font-size:20px;line-height:1.55}
-.ab-hero-photo{max-width:360px}
-@media (max-width:860px){.ab-hero-photo{max-width:200px}}
-.ab-img{display:block;width:100%;height:auto;border-radius:8px;object-fit:cover;object-position:center 20%;background:#c7d0f0}
+:root{color-scheme:light;--navy:#0d1c6d;--blue:#1034a6;--mid:#2a4bb8;--gold:#efcb89;--deep:#e09f27;--pale:#e7eaf6;--ink:#1c2340}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 'Source Serif 4',Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-weight:400;color:var(--navy);text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;margin-bottom:24px}
+h3{font-size:22px;line-height:1.25}
+p{margin:0 0 18px;max-width:64ch}
+p:last-child{margin-bottom:0}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.band{padding:clamp(56px,7vw,104px) max(20px,calc((100% - 1160px)/2))}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font:400 18px/1.3 'Hammersmith One','Trebuchet MS',sans-serif;padding:17px 26px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#f7dda9}
+.navy .btn:focus-visible,.navy a:focus-visible{outline-color:#fff}
+.dark{background:var(--navy);color:#fff}.dark:hover{background:var(--blue)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<style>h1,h2,h3{font-family:'Martel Sans',sans-serif !important;font-weight:700 !important}
-[style*="Martel Sans"]{font-weight:700 !important}
-h1,h2,h3{-webkit-text-stroke:0 !important}</style>
-<style>html{font-synthesis-weight:none}</style>
-<style>nav[aria-label="Main"] a,.wc-btn,.wc-btn-light,.wc-btn-ghost,.wc-btn-gold,.mc-cta,.dc-cta,.gd-btn,.fe-vote,button,a[style*="text-transform: uppercase"][style*="padding"]{font-family:'Source Serif 4',Georgia,serif !important;font-weight:600 !important;-webkit-text-stroke:0 !important;text-transform:none !important;letter-spacing:0 !important}
-.wc-btn,.wc-btn-light,.wc-btn-ghost,.wc-btn-gold,.mc-cta,.dc-cta,.gd-btn,.fe-vote,a[style*="text-transform: uppercase"][style*="padding"]{font-weight:700 !important;font-size:19px !important}
-nav[aria-label="Main"] a.wc-btn{font-size:17px !important}
-nav[aria-label="Main"] a:not(.wc-btn){font-family:'Martel Sans',sans-serif !important;font-weight:600 !important}
-.wc-btn,.wc-btn-light,.wc-btn-ghost,.wc-btn-gold,.mc-cta,.dc-cta,.gd-btn,.fe-vote,button,a[style*="text-transform: uppercase"][style*="padding"]{font-family:'Martel Btn','Martel Sans',sans-serif !important;font-weight:800 !important}
-.wc-btn,.wc-btn-light,.wc-btn-ghost,.wc-btn-gold,.mc-cta,.dc-cta,.gd-btn,.fe-vote,a[style*="text-transform: uppercase"][style*="padding"]{border-radius:4px !important}
-@media (max-width:760px){.wc-btn,.wc-btn-light,.wc-btn-ghost,.wc-btn-gold,.mc-cta,.dc-cta,.gd-btn,.fe-vote,a[style*="text-transform: uppercase"][style*="padding"]{font-size:18px !important}}</style>
-<style>/* Martel Sans 800 with balanced line metrics so button text sits centred */
-@font-face{font-family:'Martel Btn';font-style:normal;font-weight:800;font-display:swap;ascent-override:125%;descent-override:57%;line-gap-override:0%;src:url(https://fonts.gstatic.com/s/martelsans/v14/h0GxssGi7VdzDgKjM-4d8hB_4fuOH0gFq9xRc5g.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Martel Btn';font-style:normal;font-weight:800;font-display:swap;ascent-override:125%;descent-override:57%;line-gap-override:0%;src:url(https://fonts.gstatic.com/s/martelsans/v14/h0GxssGi7VdzDgKjM-4d8hB_4fuAH0gFq9xR.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;padding:16px max(20px,calc((100% - 1160px)/2))}
+.top img,.top svg{height:42px;width:auto;display:block}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 26px;margin-left:auto}
+.top nav a{color:var(--navy);text-decoration:none;font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-size:17px;padding:10px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:560px){.top nav{margin-left:0;gap:0;justify-content:space-between;flex-wrap:nowrap;width:100%}.top nav a{font-size:clamp(13px,3.8vw,15px)}}
+</style>
+<style>
+.pale{background:var(--pale)}.navy{background:var(--navy);color:#fff}.light{background:#fae7bd}
+h1{font-size:clamp(36px,4.6vw,58px);line-height:1.08;margin-bottom:20px}
+.lead{font:400 clamp(21px,2.1vw,27px)/1.35 'Hammersmith One','Trebuchet MS',sans-serif;color:var(--navy);max-width:28em;text-wrap:pretty}
+.cta{padding-block:clamp(44px,5vw,72px);display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}.cta h2{margin:0;max-width:16em;font-size:clamp(26px,2.8vw,36px)}.top nav [aria-current]{text-decoration:underline;text-underline-offset:5px}
+.hi{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,7vw,100px);align-items:center}
+.hi img{display:block;width:100%;max-width:370px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:999px 999px 6px 6px;box-shadow:18px 18px 0 var(--navy);justify-self:center}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px)}
+.story p{font-size:20px}.story h2{margin:30px 0 18px;font-size:clamp(26px,2.8vw,36px)}
+.sides>div{border-top:3px solid var(--navy);padding:18px 0 34px}.sides h3{margin-bottom:10px}
+.adhd p{font:400 clamp(24px,2.9vw,38px)/1.3 'Hammersmith One','Trebuchet MS',sans-serif;max-width:25em;text-wrap:balance}.adhd b{font-weight:400;color:var(--gold)}
+.cats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:center}
+.cats img{display:block;width:100%;height:auto;border-radius:6px}
+@media(max-width:760px){.hi,.story,.cats{grid-template-columns:minmax(0,1fr)}.hi img{max-width:290px;justify-self:start}}
+</style>
+<style>
+.ghost{position:relative;padding-top:clamp(36px,6.500vw,88px);margin-bottom:clamp(28px,4vw,48px)}
+.ghost p{position:absolute;top:0;left:-.03em;margin:0;max-width:none;font:400 clamp(52px,13vw,168px)/1 'Hammersmith One','Trebuchet MS',sans-serif;letter-spacing:-.02em;color:var(--pale);white-space:nowrap}
+.ghost h2{position:relative;margin:0}
+.wall{columns:3 300px;column-gap:24px}
+.wall figure{break-inside:avoid;margin:0 0 24px;background:#f4f6fc;border-radius:32px 32px 32px 8px;padding:32px}
+.wall svg{display:block;margin-bottom:14px}
+.wall blockquote{margin:0 0 16px;font-style:italic;line-height:1.55;color:var(--navy)}
+.wall blockquote p{margin-bottom:10px}
+.wall figcaption{font-size:15px;line-height:1.4;color:#6b5a52}
+.wall figcaption strong{display:block;color:var(--blue);font:400 15px/1.5 'Hammersmith One','Trebuchet MS',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:480px){.wall figure{padding:26px 24px}}
+</style>
+<style>
+footer{padding-block:44px!important}
+footer a{color:#fff}
+footer img,footer svg{height:42px;width:auto;display:block}
+.ft{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid #4a5cad}
+.legal{display:flex;flex-wrap:wrap;gap:12px 26px;font-size:16px;padding-top:22px}
+</style>
 </head>
-<body>
-<div style="width: 100%; background: #ffffff; color: #3f2e28; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.6">
-
-<!-- HEADER -->
-<header style="background: #ffffff; border-bottom: 1px solid #c7d0f0">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; position: relative">
-    <a href="/" aria-label="With Cathy – home" style="display: flex; align-items: center; text-decoration: none"><img src="/withcathy-logo-for-light-bg.svg" alt="With Cathy" height="40"></a>
-    <input type="checkbox" id="wc-nav-toggle" class="wc-nav-toggle">
-    <label for="wc-nav-toggle" class="wc-burger" aria-label="Open menu"><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><path d="M1 1 h24 M1 9 h24 M1 17 h24" fill="none" stroke="#0d1c6d" stroke-width="2.5" stroke-linecap="round"></path></svg></label>
-    <nav aria-label="Main" class="wc-nav-links" style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-family: 'Martel Sans', sans-serif; font-size: 15px; font-weight: 600">
-      <a href="/#how" style="text-decoration: none">How it works</a>
-      <a href="/#about" style="text-decoration: none">About</a>
-      <a href="/#questions" style="text-decoration: none">Questions</a>
-      <a href="/#calculator" style="text-decoration: none">Calculator</a>
-    </nav>
-  </div>
+<body id="top">
+<header class="top">
+<a href="/" aria-label="With Cathy, home"><svg viewBox="38 38.53 455.76 158.15" width="121" height="42" aria-hidden="true"><path d="M53.246 78.0 45.012 53.85 49.796 53.804 55.684 71.882 54.626 71.79 61.02 57.668H63.872L70.312 71.836L69.07 71.928L75.004 53.85H79.788L71.646 78.0H68.38L61.664 62.636L62.722 62.774L56.466 78.0Z M84.891 78.0V53.85H89.629V78.0ZM87.191 48.514Q85.673 48.514 84.845 47.732Q84.017 46.95 84.017 45.524Q84.017 44.19 84.868 43.362Q85.719 42.534 87.191 42.534Q88.709 42.534 89.537 43.316Q90.365 44.098 90.365 45.524Q90.365 46.858 89.514 47.686Q88.663 48.514 87.191 48.514Z M99.88 78.0V47.686H104.618V78.0ZM94.866 58.45V53.85H110.23V58.45Z M114.562 78.0V43.96H119.3V58.818L118.472 59.37Q118.932 57.76 120.266 56.403Q121.6 55.046 123.44 54.195Q125.28 53.344 127.212 53.344Q129.972 53.344 131.812 54.425Q133.652 55.506 134.572 57.714Q135.492 59.922 135.492 63.28V78.0H130.754V63.602Q130.754 61.532 130.202 60.175Q129.65 58.818 128.5 58.197Q127.35 57.576 125.648 57.668Q124.268 57.668 123.118 58.105Q121.968 58.542 121.117 59.324Q120.266 60.106 119.783 61.141Q119.3 62.176 119.3 63.372V78.0Z" fill="#2a4bb8"/><g transform="translate(42 98.6875) scale(.78333)" fill="none" stroke-width="32"><path d="M96.48 84.6A44 44 0 1 1 96.48 35.4" stroke="#0d1c6d"/><path d="M101.35 44.95A44 44 0 0 1 101.35 75.05" stroke="#e8b558"/></g><path d="M140.56 188.6875 174.04 104.6875H193.24L226.48 188.6875H202.84L188.44 149.6875Q187.24 146.4475 186.28 143.6875Q185.32 140.9275 184.48 138.2875Q183.64 135.6475 182.86 132.8875Q182.08 130.1275 181.48 126.8875L185.32 126.7675Q184.6 130.2475 183.82 133.0075Q183.04 135.7675 182.2 138.2875Q181.36 140.8075 180.34 143.5675Q179.32 146.3275 178.12 149.6875L163.72 188.6875ZM156.88 174.7675 163.96 157.9675H202.84L209.44 174.7675Z M250.5975 188.6875V125.2075H225.1575V104.6875H300.6375V125.2075H274.3575V188.6875Z M367.59 188.6875V104.6875H391.35V188.6875ZM316.71 188.6875V104.6875H340.47V188.6875ZM325.71 157.2475 325.83 136.3675H380.67V157.2475Z M435.03875 188.6875V146.8075L435.87875 152.6875L401.91875 104.6875H428.55875L454.47875 141.8875L440.43875 141.5275L463.83875 104.6875H489.75875L457.23875 154.0075L459.03875 145.8475V188.6875Z" fill="#0d1c6d"/></svg></a>
+<nav aria-label="Main"><a href="/#how">How it works</a><a href="/about/" aria-current="page">About</a><a href="/media/">Media</a><a href="/#questions">Questions</a><a href="/#calculator">Calculator</a></nav>
 </header>
-
 <main>
-
-<!-- HERO -->
-<section id="top" style="background: #ffffff">
-  <div class="mc-wrap" style="padding-top: 72px; padding-bottom: 88px">
-    <div class="mc-hero">
-      <div style="display: flex; flex-direction: column; gap: 24px">
-        <span class="mc-kicker">About</span>
-        <h1 style="margin: 0; font-family: 'Martel Sans', sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 50px); line-height: 1.08; letter-spacing: 0.005em; color: #0d1c6d">Hi, I’m Cathy.</h1>
-        <p style="margin: 0; font-family: 'Martel Sans', sans-serif; font-weight: 700; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.35; color: #1034a6">I help small business owners make decisions they can stand behind, using behavioural science.</p>
-      </div>
-      <div class="mc-say-photo ab-hero-photo"><div class="b"></div><img src="/images/cathy-desk.jpg" alt="Cathy at home, chin resting on her hand, smiling" width="800" height="1192" style="aspect-ratio: 4 / 5"></div>
-    </div>
-  </div>
+<section class="band pale hi">
+<div><h1>Hi, I’m Cathy.</h1>
+<p class="lead">I help businesses that run on appointments keep the customers they already have, using behavioral science.</p></div>
+<img src="/images/cathy-desk.jpg" alt="Cathy at home, chin resting on her hand, smiling" width="800" height="1192">
 </section>
-
-<!-- STORY -->
-<section style="background: #f4f6fc">
-  <div class="mc-wrap" style="display: flex; flex-direction: column; gap: 40px">
-    <div class="mc-invest">
-      <div style="display: flex; flex-direction: column; gap: 22px">
-        <p class="mc-p" style="font-size: 20px">I started in tech (SAP, Oracle, teaching computer science), then worked my way from tech VA to copywriter to launch strategist behind 5- and 6-figure launches.</p>
-        <p class="mc-p" style="font-size: 20px">Every launch was a string of decisions made without enough information, and <strong style="color: #0d1c6d">I kept watching smart, capable people stall on calls they were perfectly able to make.</strong></p>
-        <p style="margin: 0; font-family: 'Martel Sans', sans-serif; font-weight: 800; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.25; color: #0d1c6d">So I went and studied why.</p>
-        <p class="mc-p" style="font-size: 20px">I hold two business degrees and I’m finishing an MSc in Behavioural Economics.</p>
-      </div>
-      <img class="ab-img" src="/images/cathy-portrait.jpg" alt="Cathy close up, sipping coffee and smiling with her eyes" width="960" height="720" loading="lazy" style="aspect-ratio: 4 / 3">
-    </div>
-    <div class="ab-two">
-      <div style="background: #e7eaf6"><span style="color: #1034a6">The behavioural science</span><p style="color: #283c41">The behavioural science tells me what’s going on when someone’s stuck: the assumptions, the biases, the way a choice gets framed before you’ve even started thinking.</p></div>
-      <div style="background: #172a8f"><span style="color: #c7d0f0">The business side</span><p style="color: #ffffff">The business side keeps me honest, because a decision that looks elegant on paper still has to pay your rent.</p></div>
-    </div>
-  </div>
+<section class="band story">
+<div><p>I started in tech (SAP, Oracle, teaching computer science), then worked my way from tech VA to copywriter to launch strategist behind 5- and 6-figure launches.</p>
+<p>Launches are about getting new people in. I’ve also worked on the other half: <strong>I’ve built a referral system that helped coaches fill their client roster, and I’ve reduced dropouts from my clients’ memberships.</strong></p>
+<h2>And then I went and studied why people stay or leave.</h2>
+<p>I hold two business degrees and I’m doing a master’s in behavioral economics.</p></div>
+<div class="sides"><div><h3>The behavioral science</h3><p>The behavioral science tells me what’s going on when someone doesn’t show up: what they forgot, what felt awkward, and what the message made them feel before they’d even finished reading it.</p></div>
+<div><h3>The business side</h3><p>The business side keeps me honest, because a message that looks elegant on paper still has to fill the chair.</p></div></div>
 </section>
-
-<!-- ADHD -->
-<section style="background: #0d1c6d; color: #ffffff">
-  <div class="mc-wrap" style="max-width: 980px">
-    <p style="margin: 0; font-family: 'Martel Sans', sans-serif; font-weight: 700; font-size: clamp(24px, 2.8vw, 34px); line-height: 1.35; color: #ffffff">And like a lot of my clients, I have ADHD, so <span style="color: #efcb89">I know exactly what it’s like when every open decision keeps running in the background.</span></p>
-  </div>
+<section class="band navy adhd"><p>And I have ADHD, so I know exactly what it’s like to <b>when “book that appointment” keeps running in the background.</b></p></section>
+<section class="band cats">
+<img src="/images/cathy-cats-armchair.jpg" alt="Cathy laughing in her armchair, with one cat in her lap and another curled up behind her head" width="900" height="900" loading="lazy">
+<p class="lead">I split my time between my office armchair and a number of specialty coffee shops, usually with a book in hand and a sleepy cat in my lap.</p>
 </section>
-
-<!-- CAT -->
-<section style="background: #ffffff">
-  <div class="mc-wrap mc-invest">
-    <img class="ab-img" src="/images/cathy-cats-armchair.jpg" alt="Cathy laughing in her armchair, with one cat in her lap and another curled up behind her head" width="900" height="900" loading="lazy" style="aspect-ratio: 1 / 1; object-position: center">
-    <div style="display: flex; flex-direction: column; gap: 28px">
-      <p class="mc-p" style="font-size: 22px; line-height: 1.6">I split my time between my office armchair and a number of specialty coffee shops, usually with a book in hand and a sleepy cat in my lap.</p>
-    </div>
-  </div>
+<section class="band light cta">
+<h2>Wondering what your own empty chairs cost you?</h2>
+<a class="btn dark" href="/#calculator" data-rybbit-event="calculator_click" data-rybbit-prop-location="about_page">Calculate how much you stand to lose</a>
 </section>
-
+<section class="band">
+<div class="ghost"><p>Testimonials</p><h2>Look mom, I’m famous</h2></div>
+<div class="wall"><figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy looked at website data, email data and figured out ways to improve. I finally feel like I can effectively communicate and connect with my customers! Her mix of creativity and analytics is a winning combination.”</p></blockquote><figcaption><strong>Laura Beck</strong>Founder of LottoLove</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“I would usually have said yes and powered on through when I actually wanted to say no. Cathy presented a way to make this decision that was entirely different from anything I’d tried before. It was faster, I stayed in integrity, and I wasn’t second-guessing afterwards. It turned out to be the right decision for me and for my client.”</p></blockquote><figcaption><strong>Hannah Williams</strong>AAC Consultant for ND Families</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Her process is impeccable. Thorough initial analysis, data-based decisions along the way, perfect organization, timing and project management. All that combined expectedly leads to an amazing result.”</p></blockquote><figcaption><strong>Maksim Matrenitckii</strong>CEO of Cyberian Mine GmbH</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy was an absolute godsend for my business! She helped me realize why my website wasn’t converting. I knew already that her copywriting skills were off the charts as I had seen the results of her other clients, but what really impressed me was her strategic approach.”</p></blockquote><figcaption><strong>Wiebke Uhlendorf</strong>AI Consultant | Co-Founder &amp; Creator of MyStoryPro AI</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Run. DONT WALK. Go book time to work with and speak with Cathy. Because she just gets it.</p><p>[…] when we first met she knew I was playing too small and not putting myself out there because I didn’t know my own worth.</p><p>She just made all the stuff in my head make sense. I was over complicating everything about my business. I had no clear path forward and she helped me line up my next steps.</p><p>I have never met anyone like Cathy; she is a unicorn!”</p></blockquote><figcaption><strong>Shayla Bunting</strong>Tech Virtual Assistant</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy is my go-to when it comes to revamping my funnel, sales emails, welcome sequence, and ensuring my business is evolving along with my audience’s needs!”</p></blockquote><figcaption><strong>Danielle Langton</strong>Business Consultancy Founder</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Knowledgeable, kind, always listening. A wordsmith extraordinaire with a strategic mind for designing funnels and writing copy and a stunning work ethic.”</p></blockquote><figcaption><strong>Ioana Stepanov</strong>Brand Strategist &amp; Agency Founder</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“My website copy lacked the necessary vibrancy to properly showcase the romantic and magical nature of beach weddings. Cathy has enhanced the overall user experience and led to tangible business growth.”</p></blockquote><figcaption><strong>Ramona Macovei</strong>Destination Wedding Designer &amp; Planner</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“As an ADHDer who isn’t consistent or methodical, I needed someone who could come alongside my work and follow thru where I can’t. Cathy comes with all the strategy and copy support that I’d been on the lookout for for the last several years, and I’m so grateful to be seeing the forward movement that I’ve always dreamed of.”</p></blockquote><figcaption><strong>Stephanie Galindo</strong>Life Quality Coach for ADHD Women</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“I’ve had the pleasure to work with Cathy on a community management project for a quite known Facebook group. Let me tell you, I was impressed by her talent! Cathys writing skills and her creative mind that seems to overflow on ideas stoked me. Give her some notes and the copy she delivers is on point and will leave you awe-inspired. I would 100% recommend to work with her!”</p></blockquote><figcaption><strong>Katharina Gross</strong>Social Media Manager</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy... what to say about Cathy that doesn’t feel like a woeful understatement or approximation of her brilliance? She is extraordinary.</p><p>[…] And the best thing about Cathy? She works actively (and on principle) WITH your system - not against it. […] She follows the data - yes always - but she is also brilliantly creative in her ability to brainstorm ways of meeting the data AND your needs.</p><p>She is NOT a one-format-ready-meal-microwave-ovenable solution. She will walk with you, step by step, until you can walk on your own.</p><p>I cannot recommend her enough. And for an ADHD brain like mine - Cathy is absolute gold, because she GETS IT.”</p></blockquote><figcaption><strong>Allegra Catolfi Salvoni</strong>Executive Coach &amp; Coach Mentor</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy will come back to me with the most amazing strategy and outside-the-box thinking. She helped me see what my audience is telling me, as opposed to me guessing. She validated which of my big ideas are not only needed... but WANTED.”</p></blockquote><figcaption><strong>Patrice Poltzer</strong>Video Storytelling Coach &amp; SaaS Founder</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“I was in the middle of a massive rehaul of my business. I was so close to it and couldn’t quite fit all the pieces. I’d invested thousands in coaches and containers and it fell short because they couldn’t understand my vision. Cathy understood my vision so deeply in such a unique and powerful way.”</p></blockquote><figcaption><strong>Vivian McKenzie</strong>Embodied Visibility Coach</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Catalina was the best choice for our project. We launched a TikTok Christmas campaign with one hero-asset: a cover song of a classic: „Santa Baby”. A song encouraging Santa to stay home and safe in 2020, performed by famous Romanian artists. She responded instantly, and she delivered flawlessly.”</p></blockquote><figcaption><strong>Miruna Dumitrescu</strong>Group Creative @ Publicis Romania</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“I had a mind-blowing call with Cathy! I needed a little direction to get started with my funnel, and holy sushi, she’s the Elon Musk of the funnels!</p><p>Our call was so helpful, I can’t wait to get this all started.. You are so knowledgeable, kind, always listening, and made sure that all my doubts were gone!</p><p>And, most important, you gave REAL value, making sure I’d make the right choice for my needs!</p><p>Also, your infinite talent for verses is out of this world!</p><p>Thank you!!”</p></blockquote><figcaption><strong>Meg Rouje</strong>Experimental Photographer</figcaption></figure>
+<figure><svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"/></svg><blockquote><p>“Cathy really surprised me by putting so much extra time and effort into our project, always coming up with new strategies &amp; ideas and willing to go the extra mile. She was not just fulfilling the demands of the project, but also she showed her extremely kind, clever &amp; wise personality in so many occasions, which made it an absolute honour to be working with her. I value Cathy and her work so much and I am really looking forward to our next projects together.”</p></blockquote><figcaption><strong>Anna Allgaeuer</strong>Embodiment Coach</figcaption></figure></div>
+</section>
 </main>
-
-<!-- TESTIMONIALS -->
-<section id="testimonials" style="background: #ffffff">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
-    <div style="position: relative; padding-top: clamp(40px, 7vw, 96px)">
-      <span aria-hidden="true" style="position: absolute; top: 0; left: -0.04em; z-index: 0; font-family: 'Martel Sans', sans-serif; font-size: clamp(36px, 13vw, 176px); line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: #e7eaf6; pointer-events: none; user-select: none">Testimonials</span>
-      <h2 style="position: relative; z-index: 1; margin: 0; font-family: 'Martel Sans', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 48px); line-height: 1.2; letter-spacing: 0.005em; color: #0d1c6d">Look mom, I’m famous</h2>
-    </div>
-    <div class="wc-tgrid" style="columns: 3 300px; column-gap: 24px">
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“I would usually have said yes and powered on through when I actually wanted to say no. Cathy presented a way to make this decision that was entirely different from anything I’d tried before. It was faster, I stayed in integrity, and I wasn’t second-guessing afterwards. It turned out to be the right decision for me and for my client.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Hannah Williams</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">AAC Consultant for ND Families</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Cathy will come back to me with the most amazing strategy and outside-the-box thinking. She helped me see what my audience is telling me, as opposed to me guessing. She validated which of my big ideas are not only needed... but WANTED.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Patrice Poltzer</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Video Storytelling Coach &amp; SaaS Founder</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Her process is impeccable. Thorough initial analysis, data-based decisions along the way, perfect organization, timing and project management. All that combined expectedly leads to an amazing result.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Maksim Matrenitckii</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">CEO of Cyberian Mine GmbH</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“I was in the middle of a massive rehaul of my business. I was so close to it and couldn’t quite fit all the pieces. I’d invested thousands in coaches and containers and it fell short because they couldn’t understand my vision. Cathy understood my vision so deeply in such a unique and powerful way.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Vivian McKenzie</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Embodied Visibility Coach</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Cathy looked at website data, email data and figured out ways to improve. I finally feel like I can effectively communicate and connect with my customers! Her mix of creativity and analytics is a winning combination.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Laura Beck</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Founder of LottoLove</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Knowledgeable, kind, always listening. A wordsmith extraordinaire with a strategic mind for designing funnels and writing copy and a stunning work ethic.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Ioana Stepanov</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Brand Strategist &amp; Agency Founder</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“My website copy lacked the necessary vibrancy to properly showcase the romantic and magical nature of beach weddings. Cathy has enhanced the overall user experience and led to tangible business growth.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Ramona Macovei</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Destination Wedding Designer &amp; Planner</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Cathy was an absolute godsend for my business! She helped me realize why my website wasn’t converting. I knew already that her copywriting skills were off the charts as I had seen the results of her other clients, but what really impressed me was her strategic approach.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Wiebke Uhlendorf</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">AI Consultant | Co-Founder &amp; Creator of MyStoryPro AI</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“As an ADHDer who isn’t consistent or methodical, I needed someone who could come alongside my work and follow thru where I can’t. Cathy comes with all the strategy and copy support that I’d been on the lookout for for the last several years, and I’m so grateful to be seeing the forward movement that I’ve always dreamed of.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Stephanie Galindo</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Life Quality Coach for ADHD Women</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Catalina was the best choice for our project. We launched a TikTok Christmas campaign with one hero-asset: a cover song of a classic: „Santa Baby”. A song encouraging Santa to stay home and safe in 2020, performed by famous Romanian artists. She responded instantly, and she delivered flawlessly.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Miruna Dumitrescu</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Group Creative @ Publicis Romania</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0">“Run. DONT WALK. Go book time to work with and speak with Cathy. Because she just gets it.</p><p style="margin: 0">[…] when we first met she knew I was playing too small and not putting myself out there because I didn’t know my own worth.</p><p style="margin: 0">She just made all the stuff in my head make sense. I was over complicating everything about my business. I had no clear path forward and she helped me line up my next steps.</p><p style="margin: 0">I have never met anyone like Cathy; she is a unicorn!”</p></blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Shayla Bunting</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Tech Virtual Assistant</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0">“I had a mind-blowing call with Cathy! I needed a little direction to get started with my funnel, and holy sushi, she’s the Elon Musk of the funnels!</p><p style="margin: 0">Our call was so helpful, I can’t wait to get this all started.. You are so knowledgeable, kind, always listening, and made sure that all my doubts were gone!</p><p style="margin: 0">And, most important, you gave REAL value, making sure I’d make the right choice for my needs!</p><p style="margin: 0">Also, your infinite talent for verses is out of this world!</p><p style="margin: 0">Thank you!!”</p></blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Meg Rouje</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Experimental Photographer</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Cathy really surprised me by putting so much extra time and effort into our project, always coming up with new strategies &amp; ideas and willing to go the extra mile. She was not just fulfilling the demands of the project, but also she showed her extremely kind, clever &amp; wise personality in so many occasions, which made it an absolute honour to be working with her. I value Cathy and her work so much and I am really looking forward to our next projects together.”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Anna Allgaeuer</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Embodiment Coach</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“I’ve had the pleasure to work with Cathy on a community management project for a quite known Facebook group. Let me tell you, I was impressed by her talent! Cathys writing skills and her creative mind that seems to overflow on ideas stoked me. Give her some notes and the copy she delivers is on point and will leave you awe-inspired. I would 100% recommend to work with her!”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Katharina Gross</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Social Media Manager</span></figcaption>
-      </figure>
-<figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0">“Cathy... what to say about Cathy that doesn’t feel like a woeful understatement or approximation of her brilliance? She is extraordinary.</p><p style="margin: 0">[…] And the best thing about Cathy? She works actively (and on principle) WITH your system - not against it. […] She follows the data - yes always - but she is also brilliantly creative in her ability to brainstorm ways of meeting the data AND your needs.</p><p style="margin: 0">She is NOT a one-format-ready-meal-microwave-ovenable solution. She will walk with you, step by step, until you can walk on your own.</p><p style="margin: 0">I cannot recommend her enough. And for an ADHD brain like mine - Cathy is absolute gold, because she GETS IT.”</p></blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Allegra Catolfi Salvoni</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Executive Coach &amp; Coach Mentor</span></figcaption>
-      </figure>
-      <figure style="margin: 0 0 24px; break-inside: avoid; background: #f4f6fc; border-radius: 32px 32px 32px 8px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="28" height="22" viewBox="0 0 28 22" fill="#e09f27" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 4C8 5 6 7 6 11h5v11H0zm16 0V12c0-7 4-11 11-12l1 4c-4 1-6 3-6 7h5v11H16z"></path></svg>
-        <blockquote style="margin: 0; font-style: italic; font-size: 18px; line-height: 1.55; color: #0d1c6d">“Cathy is my go-to when it comes to revamping my funnel, sales emails, welcome sequence, and ensuring my business is evolving along with my audience’s needs!”</blockquote>
-        <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Martel Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1034a6">Danielle Langton</span><span style="font-size: 15px; line-height: 1.4; color: #6b5a52">Business Consultancy Founder</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-<script>
-(function () {
-  var box = document.querySelector('#testimonials .wc-tgrid');
-  if (!box) return;
-  var items = [].slice.call(box.children);
-  // Place each testimonial in whichever column is shortest, so the columns end level
-  function lay(force) {
-    var w = box.clientWidth, n = w >= 948 ? 3 : (w >= 624 ? 2 : 1);
-    if (!force && box._n === n) return;
-    box._n = n;
-    box.style.columns = 'auto'; box.style.display = 'flex'; box.style.gap = '24px'; box.style.alignItems = 'flex-start';
-    box.innerHTML = '';
-    var cols = [];
-    for (var i = 0; i < n; i++) { var c = document.createElement('div'); c.style.cssText = 'flex: 1 1 0; min-width: 0; display: flex; flex-direction: column'; box.appendChild(c); cols.push(c); }
-    // measure each testimonial at column width, keep the first one on top of column 1, then place the rest tallest-first into the shortest column
-    items.forEach(function (f) { cols[0].appendChild(f); });
-    var h = items.map(function (f) { return f.offsetHeight + 24; });
-    var tot = cols.map(function () { return 0; });
-    var rest = items.slice(1).map(function (f, i) { return { f: f, h: h[i + 1] }; }).sort(function (x, y) { return y.h - x.h; });
-    var place = [{ f: items[0], h: h[0] }].concat(rest);
-    var buckets = cols.map(function () { return []; });
-    place.forEach(function (it, k) { var j = 0; if (k > 0) for (var q = 1; q < n; q++) if (tot[q] < tot[j]) j = q; buckets[j].push(it); tot[j] += it.h; });
-    // then move or swap cards between columns while that narrows the gap between the tallest and shortest column
-    function spread() { return Math.max.apply(null, tot) - Math.min.apply(null, tot); }
-    for (var round = 0; round < 60 && n > 1; round++) {
-      var best = spread(), act = null;
-      for (var x = 0; x < n; x++) for (var y = 0; y < n; y++) {
-        if (x === y) continue;
-        buckets[x].forEach(function (it, ix) {
-          if (it.f === items[0]) return;
-          tot[x] -= it.h; tot[y] += it.h; var s1 = spread(); tot[x] += it.h; tot[y] -= it.h;
-          if (s1 < best - 1) { best = s1; act = { t: 'move', x: x, y: y, ix: ix }; }
-          buckets[y].forEach(function (jt, iy) {
-            if (jt.f === items[0]) return;
-            var d = it.h - jt.h; tot[x] -= d; tot[y] += d; var s2 = spread(); tot[x] += d; tot[y] -= d;
-            if (s2 < best - 1) { best = s2; act = { t: 'swap', x: x, y: y, ix: ix, iy: iy }; }
-          });
-        });
-      }
-      if (!act) break;
-      var A = buckets[act.x][act.ix];
-      if (act.t === 'move') { buckets[act.x].splice(act.ix, 1); buckets[act.y].push(A); tot[act.x] -= A.h; tot[act.y] += A.h; }
-      else { var B = buckets[act.y][act.iy]; buckets[act.x][act.ix] = B; buckets[act.y][act.iy] = A; tot[act.x] += B.h - A.h; tot[act.y] += A.h - B.h; }
-    }
-    // keep the original order inside each column
-    var order = items.slice();
-    buckets.forEach(function (bk, j) { bk.sort(function (p, q) { return order.indexOf(p.f) - order.indexOf(q.f); }); bk.forEach(function (it) { cols[j].appendChild(it.f); }); });
-  }
-  lay(true);
-  addEventListener('resize', function () { lay(false); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { lay(true); });
-})();
-</script>
-
-<!-- FOOTER -->
-<footer style="background: #3f2e28; color: #ffffff">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-direction: column; gap: 24px">
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase">
-      <a href="/" aria-label="With Cathy – home" style="display: flex; align-items: center; text-decoration: none"><img src="/withcathy-logo-for-dark-bg.svg" alt="With Cathy" height="28"></a>
-      <span style="display: flex; flex-wrap: wrap; gap: 8px 24px">
-        <a href="mailto:chat@withcathy.com" style="color: #ffffff">chat@withcathy.com</a>
-      </span>
-    </div>
-    <nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 20px; border-top: 1px solid #6b5a52; font-size: 14px; line-height: 1.5"><a href="/terms.html" style="color: #ffffff">Terms &amp; Conditions</a><a href="/termeni.html" style="color: #ffffff">Termeni si Conditii</a><a href="/privacy.html" style="color: #ffffff">Privacy Policy</a><a href="/confidentialitate.html" style="color: #ffffff">Politica de Confidentialitate</a><a href="/delivery-cancel.html" style="color: #ffffff">Delivery, Return &amp; Cancellation Policy</a><a href="https://anpc.ro/noi-reglementari-de-la-anpc-in-ceea-ce-priveste-procedurile-de-solutionaare-alternativa-a-litigiilor-si-insolventa-a-persoanelor-fizice/" style="color: #ffffff">Procedurile de soluționare alternativă a litigiilor (ANPC)</a></nav>
-  </div>
+<footer class="band navy">
+<div class="ft"><a href="/" aria-label="With Cathy, home"><svg viewBox="38 38.53 455.76 158.15" width="121" height="42" aria-hidden="true"><path d="M53.246 78.0 45.012 53.85 49.796 53.804 55.684 71.882 54.626 71.79 61.02 57.668H63.872L70.312 71.836L69.07 71.928L75.004 53.85H79.788L71.646 78.0H68.38L61.664 62.636L62.722 62.774L56.466 78.0Z M84.891 78.0V53.85H89.629V78.0ZM87.191 48.514Q85.673 48.514 84.845 47.732Q84.017 46.95 84.017 45.524Q84.017 44.19 84.868 43.362Q85.719 42.534 87.191 42.534Q88.709 42.534 89.537 43.316Q90.365 44.098 90.365 45.524Q90.365 46.858 89.514 47.686Q88.663 48.514 87.191 48.514Z M99.88 78.0V47.686H104.618V78.0ZM94.866 58.45V53.85H110.23V58.45Z M114.562 78.0V43.96H119.3V58.818L118.472 59.37Q118.932 57.76 120.266 56.403Q121.6 55.046 123.44 54.195Q125.28 53.344 127.212 53.344Q129.972 53.344 131.812 54.425Q133.652 55.506 134.572 57.714Q135.492 59.922 135.492 63.28V78.0H130.754V63.602Q130.754 61.532 130.202 60.175Q129.65 58.818 128.5 58.197Q127.35 57.576 125.648 57.668Q124.268 57.668 123.118 58.105Q121.968 58.542 121.117 59.324Q120.266 60.106 119.783 61.141Q119.3 62.176 119.3 63.372V78.0Z" fill="#fff"/><g transform="translate(42 98.6875) scale(.78333)" fill="none" stroke-width="32"><path d="M96.48 84.6A44 44 0 1 1 96.48 35.4" stroke="#fff"/><path d="M101.35 44.95A44 44 0 0 1 101.35 75.05" stroke="#e8b558"/></g><path d="M140.56 188.6875 174.04 104.6875H193.24L226.48 188.6875H202.84L188.44 149.6875Q187.24 146.4475 186.28 143.6875Q185.32 140.9275 184.48 138.2875Q183.64 135.6475 182.86 132.8875Q182.08 130.1275 181.48 126.8875L185.32 126.7675Q184.6 130.2475 183.82 133.0075Q183.04 135.7675 182.2 138.2875Q181.36 140.8075 180.34 143.5675Q179.32 146.3275 178.12 149.6875L163.72 188.6875ZM156.88 174.7675 163.96 157.9675H202.84L209.44 174.7675Z M250.5975 188.6875V125.2075H225.1575V104.6875H300.6375V125.2075H274.3575V188.6875Z M367.59 188.6875V104.6875H391.35V188.6875ZM316.71 188.6875V104.6875H340.47V188.6875ZM325.71 157.2475 325.83 136.3675H380.67V157.2475Z M435.03875 188.6875V146.8075L435.87875 152.6875L401.91875 104.6875H428.55875L454.47875 141.8875L440.43875 141.5275L463.83875 104.6875H489.75875L457.23875 154.0075L459.03875 145.8475V188.6875Z" fill="#fff"/></svg></a><a href="mailto:chat@withcathy.com">chat@withcathy.com</a></div>
+<nav class="legal" aria-label="Legal"><a href="/terms.html">Terms &amp; Conditions</a><a href="/termeni.html">Termeni si Conditii</a><a href="/privacy.html">Privacy Policy</a><a href="/confidentialitate.html">Politica de Confidentialitate</a><a href="/delivery-cancel.html">Delivery, Return &amp; Cancellation Policy</a><a href="https://anpc.ro/noi-reglementari-de-la-anpc-in-ceea-ce-priveste-procedurile-de-solutionaare-alternativa-a-litigiilor-si-insolventa-a-persoanelor-fizice/">Procedurile de soluționare alternativă a litigiilor (ANPC)</a></nav>
 </footer>
-
-</div>
-
 <script>
-(function () {
-  var toggle = document.getElementById('wc-nav-toggle');
-  if (toggle) document.querySelectorAll('.wc-nav-links a').forEach(function (a) { a.addEventListener('click', function () { toggle.checked = false; }); });
-  var modal = document.getElementById('book-modal');
-  if (!modal) return;
-  var frame = modal.querySelector('iframe[data-src]');
-  var lastFocus;
-  function open(e) {
-    if (e) e.preventDefault();
-    if (frame && !frame.src) frame.src = frame.getAttribute('data-src');
-    lastFocus = document.activeElement;
-    modal.hidden = false;
-    document.body.style.overflow = 'hidden';
-    modal.querySelector('[data-close-book]').focus();
-  }
-  function close() { modal.hidden = true; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
-  document.querySelectorAll('[data-open-book]').forEach(function (b) { b.addEventListener('click', open); });
-  modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('[data-close-book]')) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
-})();
+{const left=new Set([25,50,75]);let tick=false;
+addEventListener('scroll',()=>{if(tick||!left.size)return;tick=true;requestAnimationFrame(()=>{tick=false;const p=scrollY/Math.max(document.documentElement.scrollHeight-innerHeight,1)*100;
+ for(const x of left)if(p>=x){left.delete(x);try{window.rybbit?.event('scroll_depth',{percent:x})}catch{}}})},{passive:true})}
 </script>
 </body>
 </html>
