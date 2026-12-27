@@ -54,12 +54,12 @@ img,svg{max-width:100%}
 <main>
 <style>
 .navy{background:var(--navy);color:#fff}.navy h1,.navy h2{color:#fff}
-.navy.hero{background:var(--blue)}
+.hero{background:var(--pale);color:var(--ink)}.hero .btn{background:var(--blue);color:#fff}
 .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,5vw,76px);align-items:center;padding-block:clamp(44px,5.5vw,80px)}
-.hero h1{font-size:clamp(32px,3.75vw,50px);line-height:1.1;margin-bottom:20px}.hero h1 span{display:block;text-wrap:balance}.hero h1 .pre{font-size:22px;line-height:1.25;margin-bottom:20px}.hero h1 em{font-style:normal;color:#efcb89}.hero p.sub{font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-size:22px;line-height:1.25;color:#fff;margin:0 0 20px}
+.hero h1{font-size:clamp(32px,3.75vw,50px);line-height:1.1;margin-bottom:20px}.hero h1 span{display:block;text-wrap:balance}.hero h1 .pre{font-size:22px;line-height:1.25;margin-bottom:20px}.hero h1 em{font-style:normal;background:linear-gradient(var(--gold),var(--gold)) 0 88%/100% .42em no-repeat;padding-inline:.06em;margin-inline:-.06em}.hero p.sub{font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-size:22px;line-height:1.25;color:var(--navy);margin:0 0 20px}
 .hero div:has(>h1){container-type:inline-size}@container (min-width:440px){.hero h1 .pre,.hero p.sub{font-size:min(28px,4cqi)}.hero h1 .pre{white-space:nowrap}}
 .hero p{font-size:22px;line-height:1.55;margin-bottom:30px;max-width:54ch}
-.diary{background:#fff;color:var(--ink);border-radius:4px 14px 14px 4px;box-shadow:-14px 14px 0 var(--navy);padding:22px 0 10px;margin-left:14px;transform:rotate(1.2deg)}
+.diary{background:#fff;color:var(--ink);border-radius:4px 14px 14px 4px;box-shadow:-14px 14px 0 var(--blue);padding:22px 0 10px;margin-left:14px;transform:rotate(1.2deg)}
 .diary b{display:block;font:400 21px/1.2 'Hammersmith One','Trebuchet MS',sans-serif;color:var(--navy);padding:0 24px 14px}
 .slot{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:13px 24px;border-top:1px solid #cfd6ee;align-items:center;font-size:17px;line-height:1.35}
 .slot time{font-family:'Hammersmith One','Trebuchet MS',sans-serif;color:var(--mid)}
@@ -71,7 +71,7 @@ img,svg{max-width:100%}
 @media(min-width:821px){.hero{min-height:calc(100vh - 79px);min-height:calc(100svh - 79px)}}
 @media(min-width:1100px) and (min-height:780px){.slot{padding-block:clamp(13px,2vh,22px);font-size:19px}.diary{padding-block:28px 14px}.slot.gone svg{height:clamp(184px,25vh,270px)}}
 </style>
-<section class="band navy hero">
+<section class="band hero">
 <div>
 <h1><span class="pre">There’s marketing that makes you more revenue.</span> <span>Then there’s marketing that <em>prevents</em> you from <em>losing</em> your <em>cashflow</em>.</span></h1>
 <p class="sub">I do the second kind.</p>
