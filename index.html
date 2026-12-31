@@ -16,7 +16,7 @@
 <script src="https://app.rybbit.io/api/script.js?siteId=5cf7d954d737" defer></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
 <style>
-:root{color-scheme:light;--navy:#0d1c6d;--blue:#1034a6;--mid:#2a4bb8;--gold:#efcb89;--deep:#e09f27;--pale:#e7eaf6;--ink:#1c2340}
+:root{color-scheme:light;--navy:#0d1c6d;--blue:#1034a6;--mid:#2a4bb8;--gold:#efcb89;--deep:#e09f27;--pale:#e7eaf6;--ink:#1c2340;--coral:#f2694c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 'Source Serif 4',Georgia,serif;overflow-x:clip}
@@ -28,10 +28,9 @@ p:last-child{margin-bottom:0}
 a{color:var(--blue)}
 img,svg{max-width:100%}
 .band{padding:clamp(56px,7vw,104px) max(20px,calc((100% - 1160px)/2))}
-.btn{display:inline-block;text-wrap:balance;background:var(--gold);color:var(--navy);font:400 18px/1.3 'Hammersmith One','Trebuchet MS',sans-serif;padding:17px 26px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
-.btn:hover{background:#f7dda9}
+.btn{display:inline-block;text-wrap:balance;background:var(--coral);color:var(--navy);font:400 18px/1.3 'Hammersmith One','Trebuchet MS',sans-serif;padding:17px 26px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#f58a72}
 .navy .btn:focus-visible,.navy a:focus-visible{outline-color:#fff}
-.dark{background:var(--navy);color:#fff}.dark:hover{background:var(--blue)}
 :focus-visible{outline:3px solid var(--deep);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -56,7 +55,7 @@ img,svg{max-width:100%}
 .navy{background:var(--navy);color:#fff}.navy h1,.navy h2{color:#fff}
 .btn small{display:block;font:400 15px/1.35 'Source Serif 4',Georgia,serif;color:inherit;margin:3px 0 0;text-align:left}
 .btn:has(small){text-align:left}
-.hero{background:var(--pale);color:var(--ink)}.hero .btn{background:var(--blue);color:#fff}
+.hero{background:var(--pale);color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,5vw,76px);align-items:center;padding-block:clamp(44px,5.5vw,80px)}
 .hero h1{font-size:clamp(32px,3.75vw,50px);line-height:1.1;margin-bottom:20px}.hero h1 span{display:block;text-wrap:balance}.hero h1 .pre{font-size:22px;line-height:1.25;margin-bottom:20px}.hero h1 .plusrow{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}.hero h1 .plus{flex:none;width:clamp(48px,6.4vw,88px);aspect-ratio:1;background:linear-gradient(var(--blue),var(--blue)) center/100% 24% no-repeat,linear-gradient(var(--blue),var(--blue)) center/24% 100% no-repeat}.hero h1 em{font-style:normal;background:linear-gradient(var(--gold),var(--gold)) 0 88%/100% .42em no-repeat;padding-inline:.06em;margin-inline:-.06em}.hero p.sub{font-family:'Hammersmith One','Trebuchet MS',sans-serif;font-size:22px;line-height:1.25;color:var(--navy);margin:0 0 20px}
 .hero div:has(>h1){container-type:inline-size}@container (min-width:440px){.hero h1 .pre,.hero p.sub{font-size:min(28px,4cqi)}.hero h1 .pre{white-space:nowrap}}
