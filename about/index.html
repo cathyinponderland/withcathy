@@ -127,10 +127,37 @@ input[type=checkbox]{width:21px;height:21px;accent-color:var(--navy);margin:0}
 </style>
 </head>
 <body id="top">
+<style>
+.burger{display:none}
+@media(max-width:640px){
+.top{position:relative}
+.burger{display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 -10px 0 auto;padding:0;border:0;background:none;color:var(--navy);cursor:pointer}
+body .top.has-burger nav{display:none;width:100%;margin:0;flex-direction:column;gap:0}
+body .top.has-burger.open nav{display:flex}
+body .top.has-burger nav a{font-size:22px;line-height:1.3;padding:14px 0;border-top:1px solid #cfd6ee}
+body .btn,body .btn:has(small){display:block;width:100%;font-size:22px;padding:19px 20px;text-align:center}
+body .btn small{font-size:18px;text-align:center;margin-top:5px}
+body .hero h1{font-size:clamp(38px,11vw,50px);line-height:1.08}
+body .hero h1 .pre,body .hero p.sub{font-size:26px;line-height:1.25;white-space:normal;text-wrap:balance}
+body .hero h1 .plusrow{display:block}
+body .hero h1 .plus{display:block;width:44px;margin:0 0 16px}
+}
+</style>
 <header class="top">
 <a href="/" aria-label="With Cathy, home"><svg viewBox="38 38.53 455.76 158.15" width="121" height="42" aria-hidden="true"><path d="M53.246 78.0 45.012 53.85 49.796 53.804 55.684 71.882 54.626 71.79 61.02 57.668H63.872L70.312 71.836L69.07 71.928L75.004 53.85H79.788L71.646 78.0H68.38L61.664 62.636L62.722 62.774L56.466 78.0Z M84.891 78.0V53.85H89.629V78.0ZM87.191 48.514Q85.673 48.514 84.845 47.732Q84.017 46.95 84.017 45.524Q84.017 44.19 84.868 43.362Q85.719 42.534 87.191 42.534Q88.709 42.534 89.537 43.316Q90.365 44.098 90.365 45.524Q90.365 46.858 89.514 47.686Q88.663 48.514 87.191 48.514Z M99.88 78.0V47.686H104.618V78.0ZM94.866 58.45V53.85H110.23V58.45Z M114.562 78.0V43.96H119.3V58.818L118.472 59.37Q118.932 57.76 120.266 56.403Q121.6 55.046 123.44 54.195Q125.28 53.344 127.212 53.344Q129.972 53.344 131.812 54.425Q133.652 55.506 134.572 57.714Q135.492 59.922 135.492 63.28V78.0H130.754V63.602Q130.754 61.532 130.202 60.175Q129.65 58.818 128.5 58.197Q127.35 57.576 125.648 57.668Q124.268 57.668 123.118 58.105Q121.968 58.542 121.117 59.324Q120.266 60.106 119.783 61.141Q119.3 62.176 119.3 63.372V78.0Z" fill="#2a4bb8"/><g transform="translate(42 98.6875) scale(.78333)" fill="none" stroke-width="32"><path d="M96.48 84.6A44 44 0 1 1 96.48 35.4" stroke="#0d1c6d"/><path d="M101.35 44.95A44 44 0 0 1 101.35 75.05" stroke="#e8b558"/></g><path d="M140.56 188.6875 174.04 104.6875H193.24L226.48 188.6875H202.84L188.44 149.6875Q187.24 146.4475 186.28 143.6875Q185.32 140.9275 184.48 138.2875Q183.64 135.6475 182.86 132.8875Q182.08 130.1275 181.48 126.8875L185.32 126.7675Q184.6 130.2475 183.82 133.0075Q183.04 135.7675 182.2 138.2875Q181.36 140.8075 180.34 143.5675Q179.32 146.3275 178.12 149.6875L163.72 188.6875ZM156.88 174.7675 163.96 157.9675H202.84L209.44 174.7675Z M250.5975 188.6875V125.2075H225.1575V104.6875H300.6375V125.2075H274.3575V188.6875Z M367.59 188.6875V104.6875H391.35V188.6875ZM316.71 188.6875V104.6875H340.47V188.6875ZM325.71 157.2475 325.83 136.3675H380.67V157.2475Z M435.03875 188.6875V146.8075L435.87875 152.6875L401.91875 104.6875H428.55875L454.47875 141.8875L440.43875 141.5275L463.83875 104.6875H489.75875L457.23875 154.0075L459.03875 145.8475V188.6875Z" fill="#0d1c6d"/></svg></a>
 <nav aria-label="Main"><a href="/about/" aria-current="page">About</a><a href="/media/">Media</a><a href="/#examples" data-ex-open data-rybbit-event="examples_click" data-rybbit-prop-location="menu">Examples</a><a href="/#calculator" data-calc-open data-rybbit-event="calculator_click" data-rybbit-prop-location="menu">Calculator</a></nav>
 </header>
+<script>
+(function(){var h=document.querySelector('.top'),n=h.querySelector('nav'),b=document.createElement('button');
+b.type='button';b.className='burger';n.id='main-menu';b.setAttribute('aria-controls','main-menu');
+b.innerHTML='<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path/></svg>';
+function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.querySelector('path').setAttribute('d',o?'M6 6l16 16M22 6L6 22':'M4 7h20M4 14h20M4 21h20')}
+set(false);h.insertBefore(b,n);h.classList.add('has-burger');
+b.addEventListener('click',function(){set(!h.classList.contains('open'))});
+n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
 <main>
 <section class="band pale hi">
 <div><h1>Hi, I’m Cathy.</h1>
